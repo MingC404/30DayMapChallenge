@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>中央研究院南京百年歷史地圖 WMTS 服務</title>
+  <link rel="stylesheet" type="text/css" href="tileserver.css" />
+  <script src="tileserver.js"></script>
+<body>
+<script>tileserver(null,'https://gis.sinica.edu.tw/nanjing/tms','https://gis.sinica.edu.tw/nanjing/wmts');</script>
+<h1>中央研究院南京百年歷史地圖 WMTS 服務</h1>
+<p>
+<b>服務網址為：https://gis.sinica.edu.tw/nanjing/wmts</b>
+</p>
+<p>
+<b>GIS應用軟體介接：</b>
+	<ul><li>
+			QuantumGIS Desktop 2.0 : open with Layer->Add WMS layer<br>
+			<a href="https://gis.rchss.sinica.edu.tw/qgis/?p=2569" target="_blank" style="text-decoration: none;color: #4183D8">https://gis.rchss.sinica.edu.tw/qgis/?p=2569</a>
+		</li>
+		<li>
+			ESRI ArcGIS Desktop 10.1+ : native WMTS implementation supported<br>
+			<a href="https://desktop.arcgis.com/en/desktop/latest/manage-data/using-arccatalog/connecting-to-gis-servers.htm" target="_blank" style="text-decoration: none;color: #4183D8">https://desktop.arcgis.com/en/desktop/latest/manage-data/using-arccatalog/connecting-to-gis-servers.htm</a>
+		</li>
+		<li>
+			ArcBruTiles plugin for ArcGIS 9.3+ : via TMS endpoint<br>
+			<a href="https://arcbrutile.codeplex.com" target="_blank" style="text-decoration: none;color: #4183D8">https://arcbrutile.codeplex.com</a>
+		</li>
+		<li>
+			OpenLayers WMTS Layer - including parsing GetCapabilities<br>
+			<a href="https://www.openlayers.org" target="_blank" style="text-decoration: none;color: #4183D8">https://www.openlayers.org</a>
+		</li>
+		<li>
+			GAIA - native WMTS (issues with 3857 to be fixed)<br>
+			<a href="https://www.thecarbonproject.com/gaia.php" target="_blank" style="text-decoration: none;color: #4183D8">https://www.thecarbonproject.com/gaia.php</a>
+		</li>
+	</ul>
+</p>
+<h3>Available maps</h3><ul><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_10K' target='_blank' style='text-decoration:none;'>首都道路系統圖 : Nanjing_10K</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_10K_1903' target='_blank' style='text-decoration:none;'>陸師學堂新測金陵省城全圖 : Nanjing_10K_1903</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_10K_1927' target='_blank' style='text-decoration:none;'>最新南京全圖 : Nanjing_10K_1927</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_10K_1930' target='_blank' style='text-decoration:none;'>南京最新全圖 : Nanjing_10K_1930</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_10K_1932' target='_blank' style='text-decoration:none;'>首都道路系統圖 : Nanjing_10K_1932</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_10K_1943' target='_blank' style='text-decoration:none;'>中華民國 江蘇省 揚子江 南京港 : Nanjing_10K_1943</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_10K_1946A' target='_blank' style='text-decoration:none;'>首都政治區現狀圖 : Nanjing_10K_1946A</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_10K_1946B' target='_blank' style='text-decoration:none;'>首都政治區都市計畫圖 : Nanjing_10K_1946B</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_10K_1946C' target='_blank' style='text-decoration:none;'>首都政治區地形圖 : Nanjing_10K_1946C</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_14.5K_1935' target='_blank' style='text-decoration:none;'>南京城市圖 : Nanjing_14.5K_1935</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_15K_1934' target='_blank' style='text-decoration:none;'>南京市簡明圖 : Nanjing_15K_1934</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_16.25K_1969' target='_blank' style='text-decoration:none;'>紫金山(南京市近郊圖) : Nanjing_16.25K_1969</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_1898' target='_blank' style='text-decoration:none;'>江甯府城圖 : Nanjing_1898</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_1910' target='_blank' style='text-decoration:none;'>南京全圖 : Nanjing_1910</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_20K_1936' target='_blank' style='text-decoration:none;'>南京市土地登記區域圖 : Nanjing_20K_1936</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_20K_1938' target='_blank' style='text-decoration:none;'>最新南京地圖 : Nanjing_20K_1938</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_20K_1943A' target='_blank' style='text-decoration:none;'>南京市市街圖 : Nanjing_20K_1943A</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_20K_1943B' target='_blank' style='text-decoration:none;'>南京市市街圖 : Nanjing_20K_1943B</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_20K_1947' target='_blank' style='text-decoration:none;'>南京市街道詳圖 : Nanjing_20K_1947</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_20K_1948' target='_blank' style='text-decoration:none;'>南京市街道詳圖 : Nanjing_20K_1948</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_22.6K' target='_blank' style='text-decoration:none;'>南京市街道詳圖 : Nanjing_22.6K</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_25K_1940' target='_blank' style='text-decoration:none;'>南京市街近傍圖 : Nanjing_25K_1940</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_50K' target='_blank' style='text-decoration:none;'>南京市全圖 : Nanjing_50K</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_50K_1937' target='_blank' style='text-decoration:none;'>新南京地圖 : Nanjing_50K_1937</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_50K_1940' target='_blank' style='text-decoration:none;'>南京市市區圖 : Nanjing_50K_1940</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanjing_50K_1946' target='_blank' style='text-decoration:none;'>首都警察廳管區地形圖（附南京街道圖、浦口街道圖、下關街道圖） : Nanjing_50K_1946</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanking_10K_1903' target='_blank' style='text-decoration:none;'>1903 陸師學新測金陵省城全圖 [10000] : Nanking_10K_1903</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanking_10K_1929' target='_blank' style='text-decoration:none;'>1929 首都城市實測圖 [10000] : Nanking_10K_1929</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanking_1928' target='_blank' style='text-decoration:none;'>1928 最新首都城市全圖 : Nanking_1928</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanking_25K_1932' target='_blank' style='text-decoration:none;'>1932 NANKING [25000] : Nanking_25K_1932</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanking_25K_1945' target='_blank' style='text-decoration:none;'>1945 NANKING [25000] : Nanking_25K_1945</a><li><a href='/showwmts/index.php?s=nanjing&l=Nanking_2K_1947' target='_blank' style='text-decoration:none;'>1947 國防部平面圖 [2000] : Nanking_2K_1947</a><li><a href='/showwmts/index.php?s=nanjing&l=airphoto_nanjing_1947' target='_blank' style='text-decoration:none;'>南京舊航照影像(1947) : airphoto_nanjing_1947</a><li><a href='/showwmts/index.php?s=nanjing&l=nanjing_10k_1909' target='_blank' style='text-decoration:none;'>陸師學堂新測金陵省城全圖 : nanjing_10k_1909</a><li><a href='/showwmts/index.php?s=nanjing&l=nanjing_10k_1933' target='_blank' style='text-decoration:none;'>南京附近一萬分一地形圖 : nanjing_10k_1933</a><li><a href='/showwmts/index.php?s=nanjing&l=nanjing_1936' target='_blank' style='text-decoration:none;'>南京市舊地籍圖分區索引(1936) : nanjing_1936</a></ul><b>參考資料：</b>
+	<ul>
+	<li>本服務採用 Klokan Technologies GmbH 之 <a href="https://github.com/klokantech/tileserver-php" target="_blank" style="text-decoration: none;color: #4183D8">tileserver-php</a> 技術開發。
+	</li>
+	<li><a href="http://www.opengeospatial.org/standards/wmts" target="_blank" style="text-decoration: none;color: #4183D8">OpenGIS Web Map Tile Service Implementation Standard</a>
+	</li>
+	</ul>
+</p>
+</body>
+</html>
+

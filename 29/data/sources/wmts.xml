@@ -1,0 +1,1053 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Capabilities xmlns="http://www.opengis.net/wmts/1.0" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/wmts/1.0 http://schemas.opengis.net/wmts/1.0/wmtsGetCapabilities_response.xsd" version="1.0.0">
+  <!-- Service Identification -->
+  <ows:ServiceIdentification>
+    <ows:Title>中央研究院南京百年歷史地圖 WMTS 服務</ows:Title>
+    <ows:ServiceType>OGC WMTS</ows:ServiceType>
+    <ows:ServiceTypeVersion>1.0.0</ows:ServiceTypeVersion>
+  </ows:ServiceIdentification>
+  <!-- Operations Metadata -->
+  <ows:OperationsMetadata>
+    <ows:Operation name="GetCapabilities">
+      <ows:DCP>
+        <ows:HTTP>
+          <ows:Get xlink:href="https://gis.sinica.edu.tw/nanjing/wmts/1.0.0/WMTSCapabilities.xml">
+            <ows:Constraint name="GetEncoding">
+              <ows:AllowedValues>
+                <ows:Value>RESTful</ows:Value>
+              </ows:AllowedValues>
+            </ows:Constraint>
+          </ows:Get>
+          <!-- add KVP binding in 10.1 -->
+          <ows:Get xlink:href="https://gis.sinica.edu.tw/nanjing/wmts?">
+            <ows:Constraint name="GetEncoding">
+              <ows:AllowedValues>
+                <ows:Value>KVP</ows:Value>
+              </ows:AllowedValues>
+            </ows:Constraint>
+          </ows:Get>
+        </ows:HTTP>
+      </ows:DCP>
+    </ows:Operation>
+    <ows:Operation name="GetTile">
+      <ows:DCP>
+        <ows:HTTP>
+          <ows:Get xlink:href="https://gis.sinica.edu.tw/nanjing/wmts/">
+            <ows:Constraint name="GetEncoding">
+              <ows:AllowedValues>
+                <ows:Value>RESTful</ows:Value>
+              </ows:AllowedValues>
+            </ows:Constraint>
+          </ows:Get>
+          <ows:Get xlink:href="https://gis.sinica.edu.tw/nanjing/wmts?">
+            <ows:Constraint name="GetEncoding">
+              <ows:AllowedValues>
+                <ows:Value>KVP</ows:Value>
+              </ows:AllowedValues>
+            </ows:Constraint>
+          </ows:Get>
+        </ows:HTTP>
+      </ows:DCP>
+    </ows:Operation>
+  </ows:OperationsMetadata>
+  <Contents>
+
+    <!--Layer-->
+    <Layer>
+      <ows:Title>首都道路系統圖</ows:Title>
+      <ows:Identifier>Nanjing_10K</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7244932 31.9905429</ows:LowerCorner>
+        <ows:UpperCorner>118.8329595 32.1306639</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_10K-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>陸師學堂新測金陵省城全圖</ows:Title>
+      <ows:Identifier>Nanjing_10K_1903</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7251954 31.995144</ows:LowerCorner>
+        <ows:UpperCorner>118.8406689 32.1139953</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_10K_1903-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>最新南京全圖</ows:Title>
+      <ows:Identifier>Nanjing_10K_1927</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7353987 31.9958702</ows:LowerCorner>
+        <ows:UpperCorner>118.8351033 32.1102025</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_10K_1927-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京最新全圖</ows:Title>
+      <ows:Identifier>Nanjing_10K_1930</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7344906 31.9980069</ows:LowerCorner>
+        <ows:UpperCorner>118.8344905 32.1099472</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_10K_1930-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>首都道路系統圖</ows:Title>
+      <ows:Identifier>Nanjing_10K_1932</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7297961 32.0049837</ows:LowerCorner>
+        <ows:UpperCorner>118.813805 32.1044383</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_10K_1932-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>中華民國 江蘇省 揚子江 南京港</ows:Title>
+      <ows:Identifier>Nanjing_10K_1943</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.6927749 32.0548017</ows:LowerCorner>
+        <ows:UpperCorner>118.7737889 32.1530545</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_10K_1943-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>首都政治區現狀圖</ows:Title>
+      <ows:Identifier>Nanjing_10K_1946A</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.790397 32.0187712</ows:LowerCorner>
+        <ows:UpperCorner>118.8297653 32.0552334</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_10K_1946A-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>首都政治區都市計畫圖</ows:Title>
+      <ows:Identifier>Nanjing_10K_1946B</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7899088 32.0188453</ows:LowerCorner>
+        <ows:UpperCorner>118.8291715 32.0545175</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_10K_1946B-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>首都政治區地形圖</ows:Title>
+      <ows:Identifier>Nanjing_10K_1946C</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7924993 32.0211056</ows:LowerCorner>
+        <ows:UpperCorner>118.8270641 32.0519651</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_10K_1946C-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京城市圖</ows:Title>
+      <ows:Identifier>Nanjing_14.5K_1935</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7055208 31.9996866</ows:LowerCorner>
+        <ows:UpperCorner>118.8729453 32.1310501</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_14.5K_1935-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京市簡明圖</ows:Title>
+      <ows:Identifier>Nanjing_15K_1934</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.6967384 31.9910576</ows:LowerCorner>
+        <ows:UpperCorner>118.8598457 32.1412245</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_15K_1934-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>紫金山(南京市近郊圖)</ows:Title>
+      <ows:Identifier>Nanjing_16.25K_1969</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7869757 32.0188858</ows:LowerCorner>
+        <ows:UpperCorner>118.9044508 32.1012966</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_16.25K_1969-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>江甯府城圖</ows:Title>
+      <ows:Identifier>Nanjing_1898</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7186058 31.9893259</ows:LowerCorner>
+        <ows:UpperCorner>118.8404517 32.1283521</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_1898-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京全圖</ows:Title>
+      <ows:Identifier>Nanjing_1910</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7228904 31.9885031</ows:LowerCorner>
+        <ows:UpperCorner>118.8402939 32.119421</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_1910-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京市土地登記區域圖</ows:Title>
+      <ows:Identifier>Nanjing_20K_1936</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7141466 31.9887845</ows:LowerCorner>
+        <ows:UpperCorner>118.8301715 32.1298416</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_20K_1936-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>最新南京地圖</ows:Title>
+      <ows:Identifier>Nanjing_20K_1938</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.6993654 31.9920728</ows:LowerCorner>
+        <ows:UpperCorner>118.8719153 32.1570942</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_20K_1938-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京市市街圖</ows:Title>
+      <ows:Identifier>Nanjing_20K_1943A</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.6794161 31.9837133</ows:LowerCorner>
+        <ows:UpperCorner>118.8723741 32.1277648</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_20K_1943A-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京市市街圖</ows:Title>
+      <ows:Identifier>Nanjing_20K_1943B</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.6801383 31.9843666</ows:LowerCorner>
+        <ows:UpperCorner>118.8713176 32.1265822</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_20K_1943B-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京市街道詳圖</ows:Title>
+      <ows:Identifier>Nanjing_20K_1947</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.6848722 31.9753267</ows:LowerCorner>
+        <ows:UpperCorner>118.8815776 32.1179556</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_20K_1947-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京市街道詳圖</ows:Title>
+      <ows:Identifier>Nanjing_20K_1948</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.6985742 31.9917922</ows:LowerCorner>
+        <ows:UpperCorner>118.872055 32.1578874</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_20K_1948-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京市街道詳圖</ows:Title>
+      <ows:Identifier>Nanjing_22.6K</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.6925488 31.9993057</ows:LowerCorner>
+        <ows:UpperCorner>118.8726925 32.109074</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_22.6K-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京市街近傍圖</ows:Title>
+      <ows:Identifier>Nanjing_25K_1940</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7026692 31.9526806</ows:LowerCorner>
+        <ows:UpperCorner>118.9119699 32.1961646</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_25K_1940-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京市全圖</ows:Title>
+      <ows:Identifier>Nanjing_50K</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.6075637 31.9431393</ows:LowerCorner>
+        <ows:UpperCorner>118.9247483 32.2396826</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_50K-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>新南京地圖</ows:Title>
+      <ows:Identifier>Nanjing_50K_1937</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.7028917 31.9809511</ows:LowerCorner>
+        <ows:UpperCorner>118.878172 32.1507771</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_50K_1937-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京市市區圖</ows:Title>
+      <ows:Identifier>Nanjing_50K_1940</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.5328827 31.8669331</ows:LowerCorner>
+        <ows:UpperCorner>119.0061119 32.2787</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_50K_1940-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>首都警察廳管區地形圖（附南京街道圖、浦口街道圖、下關街道圖）</ows:Title>
+      <ows:Identifier>Nanjing_50K_1946</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.5889148 31.9305683</ows:LowerCorner>
+        <ows:UpperCorner>119.1735085 32.2820854</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanjing_50K_1946-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>1903 陸師學新測金陵省城全圖 [10000]</ows:Title>
+      <ows:Identifier>Nanking_10K_1903</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.73438 31.99936</ows:LowerCorner>
+        <ows:UpperCorner>118.83122 32.1043</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanking_10K_1903-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>1929 首都城市實測圖 [10000]</ows:Title>
+      <ows:Identifier>Nanking_10K_1929</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.69934 32.00484</ows:LowerCorner>
+        <ows:UpperCorner>118.88517 32.11426</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanking_10K_1929-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>1928 最新首都城市全圖</ows:Title>
+      <ows:Identifier>Nanking_1928</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.73616 31.99882</ows:LowerCorner>
+        <ows:UpperCorner>118.83118 32.10851</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanking_1928-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>1932 NANKING [25000]</ows:Title>
+      <ows:Identifier>Nanking_25K_1932</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.68601 32.01236</ows:LowerCorner>
+        <ows:UpperCorner>118.8802 32.12992</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanking_25K_1932-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>1945 NANKING [25000]</ows:Title>
+      <ows:Identifier>Nanking_25K_1945</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.68458 32.01305</ows:LowerCorner>
+        <ows:UpperCorner>118.88079 32.13106</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanking_25K_1945-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>1947 國防部平面圖 [2000]</ows:Title>
+      <ows:Identifier>Nanking_2K_1947</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.796394 32.047526</ows:LowerCorner>
+        <ows:UpperCorner>118.814124 32.058018</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=Nanking_2K_1947-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京舊航照影像(1947)</ows:Title>
+      <ows:Identifier>airphoto_nanjing_1947</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.1858289 31.7368199</ows:LowerCorner>
+        <ows:UpperCorner>119.36969251 32.32044639</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/jpeg</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/jpeg" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=airphoto_nanjing_1947-jpg-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>陸師學堂新測金陵省城全圖</ows:Title>
+      <ows:Identifier>nanjing_10k_1909</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.66954250495 31.965222288333</ows:LowerCorner>
+        <ows:UpperCorner>118.89528897446 32.120481726589</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=nanjing_10k_1909-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京附近一萬分一地形圖</ows:Title>
+      <ows:Identifier>nanjing_10k_1933</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.1858289 31.7368199</ows:LowerCorner>
+        <ows:UpperCorner>119.36969251 32.32044639</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=nanjing_10k_1933-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+    <Layer>
+      <ows:Title>南京市舊地籍圖分區索引(1936)</ows:Title>
+      <ows:Identifier>nanjing_1936</ows:Identifier>
+            <ows:WGS84BoundingBox crs="urn:ogc:def:crs:OGC:2:84">
+        <ows:LowerCorner>118.1858289 31.7368199</ows:LowerCorner>
+        <ows:UpperCorner>119.36969251 32.32044639</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <TileMatrixSetLink>
+        <TileMatrixSet>GoogleMapsCompatible</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile" template="https://gis.sinica.edu.tw/nanjing/file-exists.php?img=nanjing_1936-png-{TileMatrix}-{TileCol}-{TileRow}"/>
+    </Layer>
+
+    <!--TileMatrixSet-->
+
+    <TileMatrixSet>
+      <ows:Title>GoogleMapsCompatible</ows:Title>
+      <ows:Abstract>the wellknown 'GoogleMapsCompatible' tile matrix set defined by OGC WMTS specification</ows:Abstract>
+      <ows:Identifier>GoogleMapsCompatible</ows:Identifier>
+      <ows:SupportedCRS>urn:ogc:def:crs:EPSG::3857</ows:SupportedCRS>
+      <WellKnownScaleSet>urn:ogc:def:wkss:OGC:1.0:GoogleMapsCompatible</WellKnownScaleSet>
+      <TileMatrix>
+        <ows:Identifier>0</ows:Identifier>
+        <ScaleDenominator>559082264.0287178</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>1</MatrixWidth>
+        <MatrixHeight>1</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>1</ows:Identifier>
+        <ScaleDenominator>279541132.0143589</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>2</MatrixWidth>
+        <MatrixHeight>2</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>2</ows:Identifier>
+        <ScaleDenominator>139770566.0071794</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>4</MatrixWidth>
+        <MatrixHeight>4</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>3</ows:Identifier>
+        <ScaleDenominator>69885283.00358972</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>8</MatrixWidth>
+        <MatrixHeight>8</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>4</ows:Identifier>
+        <ScaleDenominator>34942641.50179486</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>16</MatrixWidth>
+        <MatrixHeight>16</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>5</ows:Identifier>
+        <ScaleDenominator>17471320.75089743</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>32</MatrixWidth>
+        <MatrixHeight>32</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>6</ows:Identifier>
+        <ScaleDenominator>8735660.375448715</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>64</MatrixWidth>
+        <MatrixHeight>64</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>7</ows:Identifier>
+        <ScaleDenominator>4367830.187724357</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>128</MatrixWidth>
+        <MatrixHeight>128</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>8</ows:Identifier>
+        <ScaleDenominator>2183915.093862179</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>256</MatrixWidth>
+        <MatrixHeight>256</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>9</ows:Identifier>
+        <ScaleDenominator>1091957.546931089</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>512</MatrixWidth>
+        <MatrixHeight>512</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>10</ows:Identifier>
+        <ScaleDenominator>545978.7734655447</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>1024</MatrixWidth>
+        <MatrixHeight>1024</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>11</ows:Identifier>
+        <ScaleDenominator>272989.3867327723</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>2048</MatrixWidth>
+        <MatrixHeight>2048</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>12</ows:Identifier>
+        <ScaleDenominator>136494.6933663862</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>4096</MatrixWidth>
+        <MatrixHeight>4096</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>13</ows:Identifier>
+        <ScaleDenominator>68247.34668319309</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>8192</MatrixWidth>
+        <MatrixHeight>8192</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>14</ows:Identifier>
+        <ScaleDenominator>34123.67334159654</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>16384</MatrixWidth>
+        <MatrixHeight>16384</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>15</ows:Identifier>
+        <ScaleDenominator>17061.83667079827</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>32768</MatrixWidth>
+        <MatrixHeight>32768</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>16</ows:Identifier>
+        <ScaleDenominator>8530.918335399136</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>65536</MatrixWidth>
+        <MatrixHeight>65536</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>17</ows:Identifier>
+        <ScaleDenominator>4265.459167699568</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>131072</MatrixWidth>
+        <MatrixHeight>131072</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>18</ows:Identifier>
+        <ScaleDenominator>2132.729583849784</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>262144</MatrixWidth>
+        <MatrixHeight>262144</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>19</ows:Identifier>
+        <ScaleDenominator>1066.364791924892</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>524288</MatrixWidth>
+        <MatrixHeight>524288</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>20</ows:Identifier>
+        <ScaleDenominator>533.182395962446</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>1048576</MatrixWidth>
+        <MatrixHeight>1048576</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>21</ows:Identifier>
+        <ScaleDenominator>266.591197981223</ScaleDenominator>
+        <TopLeftCorner>-20037508.34278925 20037508.34278925</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>2097152</MatrixWidth>
+        <MatrixHeight>2097152</MatrixHeight>
+      </TileMatrix>
+    </TileMatrixSet>
+
+    <TileMatrixSet>
+      <ows:Identifier>WGS84</ows:Identifier>
+      <ows:Title>GoogleCRS84Quad</ows:Title>
+      <ows:SupportedCRS>urn:ogc:def:crs:EPSG:6.3:4326</ows:SupportedCRS>
+      <ows:BoundingBox crs="urn:ogc:def:crs:EPSG:6.3:4326">
+        <LowerCorner>-180.000000 -90.000000</LowerCorner>
+        <UpperCorner>180.000000 90.000000</UpperCorner>
+      </ows:BoundingBox>
+      <WellKnownScaleSet>urn:ogc:def:wkss:OGC:1.0:GoogleCRS84Quad</WellKnownScaleSet>
+      <TileMatrix>
+        <ows:Identifier>0</ows:Identifier>
+        <ScaleDenominator>279541132.01435887813568115234</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>2</MatrixWidth>
+        <MatrixHeight>1</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>1</ows:Identifier>
+        <ScaleDenominator>139770566.00717943906784057617</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>4</MatrixWidth>
+        <MatrixHeight>2</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>2</ows:Identifier>
+        <ScaleDenominator>69885283.00358971953392028809</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>8</MatrixWidth>
+        <MatrixHeight>4</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>3</ows:Identifier>
+        <ScaleDenominator>34942641.50179485976696014404</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>16</MatrixWidth>
+        <MatrixHeight>8</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>4</ows:Identifier>
+        <ScaleDenominator>17471320.75089742988348007202</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>32</MatrixWidth>
+        <MatrixHeight>16</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>5</ows:Identifier>
+        <ScaleDenominator>8735660.37544871494174003601</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>64</MatrixWidth>
+        <MatrixHeight>32</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>6</ows:Identifier>
+        <ScaleDenominator>4367830.18772435747087001801</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>128</MatrixWidth>
+        <MatrixHeight>64</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>7</ows:Identifier>
+        <ScaleDenominator>2183915.09386217873543500900</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>256</MatrixWidth>
+        <MatrixHeight>128</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>8</ows:Identifier>
+        <ScaleDenominator>1091957.54693108936771750450</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>512</MatrixWidth>
+        <MatrixHeight>256</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>9</ows:Identifier>
+        <ScaleDenominator>545978.77346554468385875225</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>1024</MatrixWidth>
+        <MatrixHeight>512</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>10</ows:Identifier>
+        <ScaleDenominator>272989.38673277234192937613</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>2048</MatrixWidth>
+        <MatrixHeight>1024</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>11</ows:Identifier>
+        <ScaleDenominator>136494.69336638617096468806</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>4096</MatrixWidth>
+        <MatrixHeight>2048</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>12</ows:Identifier>
+        <ScaleDenominator>68247.34668319308548234403</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>8192</MatrixWidth>
+        <MatrixHeight>4096</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>13</ows:Identifier>
+        <ScaleDenominator>34123.67334159654274117202</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>16384</MatrixWidth>
+        <MatrixHeight>8192</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>14</ows:Identifier>
+        <ScaleDenominator>17061.83667079825318069197</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>32768</MatrixWidth>
+        <MatrixHeight>16384</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>15</ows:Identifier>
+        <ScaleDenominator>8530.91833539912659034599</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>65536</MatrixWidth>
+        <MatrixHeight>32768</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>16</ows:Identifier>
+        <ScaleDenominator>4265.45916769956329517299</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>131072</MatrixWidth>
+        <MatrixHeight>65536</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>17</ows:Identifier>
+        <ScaleDenominator>2132.72958384978574031265</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>262144</MatrixWidth>
+        <MatrixHeight>131072</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>18</ows:Identifier>
+        <ScaleDenominator>1066.364791924893</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>524288</MatrixWidth>
+        <MatrixHeight>262144</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>19</ows:Identifier>
+        <ScaleDenominator>533.1823959624463</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>1048576</MatrixWidth>
+        <MatrixHeight>524288</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>20</ows:Identifier>
+        <ScaleDenominator>266.5911979812231</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>2097152</MatrixWidth>
+        <MatrixHeight>1048576</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>21</ows:Identifier>
+        <ScaleDenominator>133.2955989906116</ScaleDenominator>
+        <TopLeftCorner>90.000000 -180.000000</TopLeftCorner>
+        <TileWidth>256</TileWidth>
+        <TileHeight>256</TileHeight>
+        <MatrixWidth>4194304</MatrixWidth>
+        <MatrixHeight>2097152</MatrixHeight>
+      </TileMatrix>
+    </TileMatrixSet>
+
+  </Contents>
+  <ServiceMetadataURL xlink:href="https://gis.sinica.edu.tw/nanjing/wmts/1.0.0/WMTSCapabilities.xml"/>
+</Capabilities>
+

@@ -1,0 +1,540 @@
+[
+  {
+    "type": "node",
+    "id": "1712490650",
+    "name": "总统府",
+    "tags": {
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "总统府",
+      "name:zh": "总统府",
+      "name:zh-Hans": "总统府",
+      "name:zh-Hant": "總統府",
+      "public_transport": "platform",
+      "source": "GPS",
+      "source:name": "Survey"
+    },
+    "lonlat": [
+      118.791121,
+      32.0447847
+    ],
+    "source": "osm_daxinggong.osm"
+  },
+  {
+    "type": "node",
+    "id": "1742143755",
+    "name": "总统府",
+    "tags": {
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "总统府",
+      "name:zh": "总统府",
+      "name:zh-Hans": "总统府",
+      "name:zh-Hant": "總統府",
+      "public_transport": "platform",
+      "source": "GPS",
+      "source:name": "Survey"
+    },
+    "lonlat": [
+      118.7918159,
+      32.0448134
+    ],
+    "source": "osm_daxinggong.osm"
+  },
+  {
+    "type": "node",
+    "id": "4449221089",
+    "name": "总统府集合点",
+    "tags": {
+      "addr:street": "中山东路",
+      "name": "总统府集合点",
+      "name:zh": "总统府集合点",
+      "name:zh-Hans": "总统府集合点",
+      "name:zh-Hant": "總統府集合點",
+      "tourism": "information"
+    },
+    "lonlat": [
+      118.7911923,
+      32.0434642
+    ],
+    "source": "osm_daxinggong.osm"
+  },
+  {
+    "type": "node",
+    "id": "9753366453",
+    "name": "总统府停车场",
+    "tags": {
+      "amenity": "parking",
+      "layer": "-1",
+      "name": "总统府停车场",
+      "name:zh": "总统府停车场",
+      "name:zh-Hans": "总统府停车场",
+      "name:zh-Hant": "總統府停車場",
+      "parking": "underground"
+    },
+    "lonlat": [
+      118.7917994,
+      32.044361
+    ],
+    "source": "osm_daxinggong.osm"
+  },
+  {
+    "type": "node",
+    "id": "10675388017",
+    "name": "总统府",
+    "tags": {
+      "bus": "yes",
+      "name": "总统府",
+      "name:zh": "总统府",
+      "name:zh-Hans": "总统府",
+      "name:zh-Hant": "總統府",
+      "public_transport": "stop_position"
+    },
+    "lonlat": [
+      118.7910896,
+      32.0448632
+    ],
+    "source": "osm_daxinggong.osm"
+  },
+  {
+    "type": "node",
+    "id": "10675388019",
+    "name": "总统府",
+    "tags": {
+      "bus": "yes",
+      "name": "总统府",
+      "name:zh": "总统府",
+      "name:zh-Hans": "总统府",
+      "name:zh-Hant": "總統府",
+      "public_transport": "stop_position"
+    },
+    "lonlat": [
+      118.7918186,
+      32.0447579
+    ],
+    "source": "osm_daxinggong.osm"
+  },
+  {
+    "type": "way",
+    "id": "62353727",
+    "name": "总统府",
+    "tags": {
+      "alt_name": "南京总统府",
+      "alt_name:en": "Presidential Palace of Nanjing",
+      "alt_name:zh": "南京总统府",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "ncha",
+      "heritage:operator:wikidata": "Q7603002",
+      "heritage:operator:wikipedia": "zh:国家文物局",
+      "heritage:since": "2013",
+      "historic": "heritage",
+      "historic:civilization": "modern_chinese",
+      "historic:period": "modern;1912–1947",
+      "museum": "history",
+      "name": "总统府",
+      "name:en": "Presidential Palace",
+      "name:zh": "总统府",
+      "name:zh-Hans": "总统府",
+      "name:zh-Hant": "總統府",
+      "ncha:inscription_date": "2013-03-05",
+      "ncha:name": "孙中山临时大总统府及南京国民政府建筑遗存",
+      "ncha:type": "近现代重要史迹及代表性建筑",
+      "protected_area": "historic_district",
+      "protection_title": "全国重点文物保护单位",
+      "ref:heritage:CN": "7-1707-5-100",
+      "tourism": "museum",
+      "tourism:level:CN": "AAAA",
+      "wikidata": "Q1065016",
+      "wikipedia": "zh:南京总统府"
+    },
+    "lonlat": [
+      118.79244762777778,
+      32.04595117777777
+    ],
+    "source": "osm_daxinggong.osm"
+  },
+  {
+    "type": "way",
+    "id": "94327966",
+    "name": "南京图书馆",
+    "tags": {
+      "addr:city": "南京市",
+      "addr:district": "玄武区",
+      "addr:housenumber": "189号",
+      "addr:street": "中山东路",
+      "amenity": "library",
+      "building": "yes",
+      "internet_access": "wlan",
+      "internet_access:fee": "no",
+      "layer": "1",
+      "name": "南京图书馆",
+      "name:en": "Nanjing Library",
+      "name:zh": "南京图书馆",
+      "name:zh-Hans": "南京图书馆",
+      "name:zh-Hant": "南京圖書館",
+      "wikipedia": "zh:南京图书馆"
+    },
+    "lonlat": [
+      118.79053210344829,
+      32.044024517241375
+    ],
+    "source": "osm_daxinggong.osm"
+  },
+  {
+    "type": "way",
+    "id": "321096452",
+    "name": "总统府文书局办公楼子超楼",
+    "tags": {
+      "building": "yes",
+      "name": "总统府文书局办公楼子超楼",
+      "name:en": "Zichao Building",
+      "name:zh": "总统府文书局办公楼子超楼",
+      "name:zh-Hans": "总统府文书局办公楼子超楼",
+      "name:zh-Hant": "總統府文書局辦公樓子超樓"
+    },
+    "lonlat": [
+      118.7923924,
+      32.04682722857143
+    ],
+    "source": "osm_daxinggong.osm"
+  },
+  {
+    "type": "way",
+    "id": "321096461",
+    "name": "总统府门楼",
+    "tags": {
+      "building": "yes",
+      "height": "12.4",
+      "layer": "1",
+      "name": "总统府门楼",
+      "name:en": "The front gate",
+      "name:zh": "总统府门楼",
+      "name:zh-Hans": "总统府门楼",
+      "name:zh-Hant": "總統府門樓"
+    },
+    "lonlat": [
+      118.79232668571429,
+      32.044849371428576
+    ],
+    "source": "osm_daxinggong.osm"
+  },
+  {
+    "type": "way",
+    "id": "1061577687",
+    "name": "六朝博物馆",
+    "tags": {
+      "addr:city": "南京市",
+      "addr:district": "玄武区",
+      "addr:housenumber": "302号",
+      "addr:province": "江苏省",
+      "addr:street": "长江路",
+      "air_conditioning": "yes",
+      "building": "yes",
+      "building:levels": "4",
+      "fee": "yes",
+      "internet_access": "wlan",
+      "internet_access:fee": "no",
+      "museum": "history",
+      "name": "六朝博物馆",
+      "name:en": "The Oriental Metropolitan Museum (The 3rd-6th Century)",
+      "name:zh": "六朝博物馆",
+      "name:zh-Hans": "六朝博物馆",
+      "name:zh-Hant": "六朝博物館",
+      "opening_hours": "Tu-Su 9:00-17:30",
+      "phone": "+86 25 5232 6032",
+      "tourism": "museum",
+      "website": "https://www.njmuseumadmin.com/Stadium/index/id/6"
+    },
+    "lonlat": [
+      118.79400155555555,
+      32.044859522222225
+    ],
+    "source": "osm_daxinggong.osm"
+  },
+  {
+    "type": "way",
+    "id": "461035550",
+    "name": "仪凤门",
+    "tags": {
+      "building": "yes",
+      "historic": "city_gate",
+      "layer": "1",
+      "name": "仪凤门",
+      "name:en": "Yifeng Gate",
+      "name:zh": "仪凤门",
+      "name:zh-Hans": "仪凤门",
+      "name:zh-Hant": "儀鳳門"
+    },
+    "lonlat": [
+      118.74235258000002,
+      32.09370948
+    ],
+    "source": "osm_yifeng.osm"
+  },
+  {
+    "type": "node",
+    "id": "1530463144",
+    "name": "中华门地铁站",
+    "tags": {
+      "bench": "no",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "中华门地铁站",
+      "public_transport": "platform",
+      "shelter": "no",
+      "wheelchair": "yes"
+    },
+    "lonlat": [
+      118.7714879,
+      32.0089583
+    ],
+    "source": "osm_zhonghua.osm"
+  },
+  {
+    "type": "node",
+    "id": "1532713438",
+    "name": "中华门",
+    "tags": {
+      "barrier": "sally_port",
+      "bicycle": "yes",
+      "foot": "yes",
+      "motorcar": "yes",
+      "motorcycle": "yes",
+      "name": "中华门",
+      "name:en": "Zhonghuamen",
+      "source": "bing"
+    },
+    "lonlat": [
+      118.7763483,
+      32.0139815
+    ],
+    "source": "osm_zhonghua.osm"
+  },
+  {
+    "type": "node",
+    "id": "10023486731",
+    "name": "中华门街道",
+    "tags": {
+      "capital": "8",
+      "name": "中华门街道",
+      "name:en": "Zhonghuamen",
+      "name:zh": "中华门街道",
+      "name:zh-Hans": "中华门街道",
+      "name:zh-Hant": "中華門街道",
+      "name:zh-Latn-pinyin": "Zhōnghuámén Jiēdào",
+      "place": "suburb",
+      "place:CN": "subdistrict",
+      "wikidata": "Q10872517",
+      "wikipedia": "zh:中华门街道"
+    },
+    "lonlat": [
+      118.7756359,
+      32.0127206
+    ],
+    "source": "osm_zhonghua.osm"
+  },
+  {
+    "type": "way",
+    "id": "318052307",
+    "name": "中华门城堡",
+    "tags": {
+      "addr:city": "南京市",
+      "addr:street": "中华路",
+      "leisure": "park",
+      "name": "中华门城堡"
+    },
+    "lonlat": [
+      118.77652570000001,
+      32.01496124545454
+    ],
+    "source": "osm_zhonghua.osm"
+  },
+  {
+    "type": "way",
+    "id": "788486982",
+    "name": "镇淮桥",
+    "tags": {
+      "bridge": "yes",
+      "highway": "service",
+      "layer": "1",
+      "name": "镇淮桥"
+    },
+    "lonlat": [
+      118.77684070000001,
+      32.0155126
+    ],
+    "source": "osm_zhonghua.osm"
+  },
+  {
+    "type": "node",
+    "id": "1559411875",
+    "name": "中山门",
+    "tags": {
+      "bus": "yes",
+      "description": "55",
+      "highway": "bus_stop",
+      "name": "中山门",
+      "public_transport": "platform",
+      "source": "bing",
+      "source:name": "Survey"
+    },
+    "lonlat": [
+      118.8211658,
+      32.0406819
+    ],
+    "source": "osm_zhongshan.osm"
+  },
+  {
+    "type": "node",
+    "id": "1559411876",
+    "name": "中山门",
+    "tags": {
+      "bus": "yes",
+      "description": "55",
+      "highway": "bus_stop",
+      "name": "中山门",
+      "public_transport": "platform",
+      "source": "bing",
+      "source:name": "Survey"
+    },
+    "lonlat": [
+      118.8209607,
+      32.0411417
+    ],
+    "source": "osm_zhongshan.osm"
+  },
+  {
+    "type": "way",
+    "id": "52508949",
+    "name": "中山门大街",
+    "tags": {
+      "highway": "primary",
+      "layer": "-1",
+      "name": "中山门大街",
+      "oneway": "yes",
+      "tunnel": "yes"
+    },
+    "lonlat": [
+      118.82218406,
+      32.04110856
+    ],
+    "source": "osm_zhongshan.osm"
+  },
+  {
+    "type": "way",
+    "id": "52508950",
+    "name": "中山门大街",
+    "tags": {
+      "highway": "primary",
+      "name": "中山门大街",
+      "oneway": "yes",
+      "source": "landsat"
+    },
+    "lonlat": [
+      118.82070926666665,
+      32.04105156666667
+    ],
+    "source": "osm_zhongshan.osm"
+  },
+  {
+    "type": "way",
+    "id": "138138961",
+    "name": "中山门大街",
+    "tags": {
+      "highway": "primary",
+      "layer": "-1",
+      "name": "中山门大街",
+      "oneway": "yes",
+      "source": "bing",
+      "tunnel": "yes"
+    },
+    "lonlat": [
+      118.82192996666667,
+      32.040599
+    ],
+    "source": "osm_zhongshan.osm"
+  },
+  {
+    "type": "way",
+    "id": "138138962",
+    "name": "中山门大街",
+    "tags": {
+      "highway": "primary",
+      "name": "中山门大街",
+      "oneway": "yes",
+      "source": "bing"
+    },
+    "lonlat": [
+      118.82085562500001,
+      32.0408096
+    ],
+    "source": "osm_zhongshan.osm"
+  },
+  {
+    "type": "way",
+    "id": "138138963",
+    "name": "中山门大街",
+    "tags": {
+      "highway": "primary",
+      "name": "中山门大街",
+      "oneway": "yes"
+    },
+    "lonlat": [
+      118.82426567,
+      32.041964740000004
+    ],
+    "source": "osm_zhongshan.osm"
+  },
+  {
+    "type": "way",
+    "id": "138138964",
+    "name": "中山门大街",
+    "tags": {
+      "highway": "primary",
+      "name": "中山门大街",
+      "oneway": "yes",
+      "source": "bing"
+    },
+    "lonlat": [
+      118.82406257142858,
+      32.040952757142854
+    ],
+    "source": "osm_zhongshan.osm"
+  },
+  {
+    "type": "way",
+    "id": "146635641",
+    "name": "中山门大街",
+    "tags": {
+      "highway": "primary",
+      "name": "中山门大街",
+      "oneway": "yes"
+    },
+    "lonlat": [
+      118.8228598875,
+      32.0413072
+    ],
+    "source": "osm_zhongshan.osm"
+  },
+  {
+    "type": "way",
+    "id": "859591128",
+    "name": "中山门",
+    "tags": {
+      "barrier": "sally_port",
+      "building": "yes",
+      "historic": "city_gate",
+      "historic:civilization": "imperial_chinese",
+      "name": "中山门",
+      "name:en": "Zhongshan Gate",
+      "name:es": "Puerta de Zhangshan",
+      "start_date": "1366"
+    },
+    "lonlat": [
+      118.82211796153845,
+      32.04082230769231
+    ],
+    "source": "osm_zhongshan.osm"
+  }
+]

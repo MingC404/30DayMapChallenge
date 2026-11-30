@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "decoded_frames": 57,
+  "total_duration_ms": 10800,
+  "full_opacity_hold_ms": [
+    2050,
+    2050,
+    2050,
+    2050
+  ],
+  "transition_ms": 700,
+  "stationary_title_footer_scale": true,
+  "stationary_water": true,
+  "single_clear_period_label": true,
+  "loop_seam_pixel_identical": true,
+  "loop_contains_pure_common_base": true,
+  "inputs_unchanged": true,
+  "modern_preview_matches_quantized_hold": true,
+  "dates_verified": true,
+  "gif_bytes": 2014296
+}

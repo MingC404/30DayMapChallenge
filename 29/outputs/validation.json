@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "source_hashes_checked": 17,
+  "grid": "EPSG:32650 / 440 x 440 / 60m",
+  "same_grid": true,
+  "native_resolution_degrees": 0.00025,
+  "modern_year": 2020,
+  "known_native_nodata_pixels": 0,
+  "modern_positive_evidence_outside_wall_all_quadrants": true,
+  "controls_m": [
+    70.8,
+    228.3,
+    155.7
+  ],
+  "historical_complete_footprints": false,
+  "area_growth_rates": null,
+  "png_dimensions": [
+    2600,
+    3350
+  ],
+  "png_sha256": "db73b7464f703dbd11382c4e3b472390056fb92ed3c6431d70cf30b737cff680"
+}

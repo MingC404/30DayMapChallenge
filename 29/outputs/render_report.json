@@ -1,0 +1,84 @@
+{
+  "title": "Nanjing, Layer by Layer",
+  "canvas": [
+    2600,
+    3350
+  ],
+  "projection": "EPSG:32650",
+  "grid_shape": [
+    440,
+    440
+  ],
+  "resolution_m": 60,
+  "transform": [
+    60.0,
+    0.0,
+    655380.0,
+    0.0,
+    -60.0,
+    3560400.0
+  ],
+  "bounds": [
+    655380,
+    3534000,
+    681780,
+    3560400
+  ],
+  "modern_year": 2020,
+  "source_class": 250,
+  "water_class": 207,
+  "resampling": "nearest",
+  "historical_boundary_completeness": false,
+  "controls": [
+    {
+      "name": "Zhonghua Gate",
+      "pixel": [
+        1195,
+        1973
+      ],
+      "historical_lonlat": [
+        118.77688407897949,
+        32.013534457271284
+      ],
+      "modern_lonlat": [
+        118.7763483,
+        32.0139815
+      ],
+      "distance_m": 70.8
+    },
+    {
+      "name": "Zhongshan Gate",
+      "pixel": [
+        1695,
+        1590
+      ],
+      "historical_lonlat": [
+        118.81979942321777,
+        32.041404117258146
+      ],
+      "modern_lonlat": [
+        118.82211796,
+        32.04082231
+      ],
+      "distance_m": 228.3
+    },
+    {
+      "name": "Yifeng Gate",
+      "pixel": [
+        790,
+        890
+      ],
+      "historical_lonlat": [
+        118.74212265014648,
+        32.09231891209317
+      ],
+      "modern_lonlat": [
+        118.74235258,
+        32.09370948
+      ],
+      "distance_m": 155.7
+    }
+  ],
+  "area_growth_rates": null,
+  "sha256": "db73b7464f703dbd11382c4e3b472390056fb92ed3c6431d70cf30b737cff680"
+}

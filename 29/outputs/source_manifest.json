@@ -1,0 +1,127 @@
+{
+  "records": [
+    {
+      "path": "data/sources/glad_2020_native.tif",
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/v2/2020/40N_110E.tif",
+      "sha256": "b39a00cbf23c3a7f0b1baacce1f4ceaf803555c85ae85a5a5886ec9b396a5f5a",
+      "bytes": 735418,
+      "retrieved_or_created_utc": "2026-11-30T04:25:12.290053+00:00"
+    },
+    {
+      "path": "data/sources/glad_download.html",
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/v2/download.html",
+      "sha256": "b0d8ee17fffd8cd71697803f31d5f79f016c66bad425384b9dd40d8da067c067",
+      "bytes": 45339,
+      "retrieved_or_created_utc": "2026-11-30T04:24:24.698195+00:00"
+    },
+    {
+      "path": "data/sources/glad_index.html",
+      "url": "https://gladxfer.umd.edu/users/Potapov/GLCLUC2020/Built-up_change_2000_2020/",
+      "sha256": "7a29ec97a5dabd79762e9fc5f2d02571ef1276f14b6452cbb2457c6975c80bfd",
+      "bytes": 62948,
+      "retrieved_or_created_utc": "2026-11-30T04:24:16.959438+00:00"
+    },
+    {
+      "path": "data/sources/glad_official.html",
+      "url": "https://www.glad.geog.umd.edu/dataset/GLCLUC2020",
+      "sha256": "4e245180ba76a5f153b949e3de3c41418e6f0611b0cc1d856623ed3febf4b021",
+      "bytes": 43004,
+      "retrieved_or_created_utc": "2026-11-30T04:26:08.987726+00:00"
+    },
+    {
+      "path": "data/sources/landmark_candidates.json",
+      "url": "Derived metadata; see generating script",
+      "sha256": "f4f66c4fe09b9f7a1b6fb35900b4b12f93ee58d81359997b32d40d10d9a62f70",
+      "bytes": 13029,
+      "retrieved_or_created_utc": "2026-11-30T04:28:30.308974+00:00"
+    },
+    {
+      "path": "data/sources/legend.xlsx",
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/legend.xlsx",
+      "sha256": "435bef2313d1143dce95704c1c3e965068b52749bb6208fa929699aaef89b67f",
+      "bytes": 29812,
+      "retrieved_or_created_utc": "2026-11-30T04:24:24.689410+00:00"
+    },
+    {
+      "path": "data/sources/ming_yuan.pdf",
+      "url": "https://img.dpm.org.cn/Uploads/pdf/2203/T00044_00.pdf",
+      "sha256": "a03ab0bda6cab6a348a9edca0b8c1d5b52514f872bb4c6c0bb10d7b7acdd2855",
+      "bytes": 361204,
+      "retrieved_or_created_utc": "2026-11-30T04:26:09.636348+00:00"
+    },
+    {
+      "path": "data/sources/mosaic_grid.json",
+      "url": "Derived metadata; see generating script",
+      "sha256": "d2689d83cc9730c070ffe56b2da3d858b5d1b51edd44532bcc9bdc3ba78c71d4",
+      "bytes": 65,
+      "retrieved_or_created_utc": "2026-11-30T04:25:30.824721+00:00"
+    },
+    {
+      "path": "data/sources/nanjing_catalogue.html",
+      "url": "https://gis.sinica.edu.tw/nanjing/",
+      "sha256": "c0fff414959b8dd74fe74585c40c9f6a5d6041d1ffa06297c2362eed42a65c78",
+      "bytes": 7970,
+      "retrieved_or_created_utc": "2026-11-30T04:26:09.200068+00:00"
+    },
+    {
+      "path": "data/sources/nanking_1932_mosaic.jpg",
+      "url": "https://gis.sinica.edu.tw/nanjing/ (Nanking_25K_1932 tiles, assembled without geometric changes)",
+      "sha256": "2441be4bc9f2c576127da844a76a1036965738699df99b85a3bf64148c862fba",
+      "bytes": 3251733,
+      "retrieved_or_created_utc": "2026-11-30T04:25:30.824721+00:00"
+    },
+    {
+      "path": "data/sources/osm_daxinggong.osm",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=118.790,32.039,118.802,32.049",
+      "sha256": "e1faaf4256f277764155065e42ee8549ad1f539e82dcb1a941c60f174ad7b29b",
+      "bytes": 5875853,
+      "retrieved_or_created_utc": "2026-11-30T04:28:18.670718+00:00"
+    },
+    {
+      "path": "data/sources/osm_yifeng.osm",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=118.741,32.090,118.751,32.097",
+      "sha256": "a0405be82d664e4eaf71a31af7c8841fbdc4c2c3c6a2318aee14d688838907e2",
+      "bytes": 502203,
+      "retrieved_or_created_utc": "2026-11-30T04:28:18.063797+00:00"
+    },
+    {
+      "path": "data/sources/osm_zhonghua.osm",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=118.772,32.010,118.779,32.016",
+      "sha256": "ffb6c91aba2b8dcba1f36ce68753c5ec5e141235c3e9833ed215e349675428d4",
+      "bytes": 495613,
+      "retrieved_or_created_utc": "2026-11-30T04:28:18.054749+00:00"
+    },
+    {
+      "path": "data/sources/osm_zhongshan.osm",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=118.817,32.037,118.824,32.043",
+      "sha256": "00b96ac7523cbf789374adc0ea4503226504056c35837398d37e673acf532f34",
+      "bytes": 614026,
+      "retrieved_or_created_utc": "2026-11-30T04:28:18.086655+00:00"
+    },
+    {
+      "path": "data/sources/wmts.xml",
+      "url": "https://gis.sinica.edu.tw/nanjing/wmts?SERVICE=WMTS&REQUEST=GetCapabilities",
+      "sha256": "6aefdfc420610816218ea872a4e225420f2f845d730b215cdbc88ee77e4dd66f",
+      "bytes": 47941,
+      "retrieved_or_created_utc": "2026-11-30T04:24:25.330346+00:00"
+    },
+    {
+      "path": "data/sources/zhang_2009_republication.html",
+      "url": "https://www.thepaper.cn/newsDetail_forward_31120700",
+      "sha256": "adf6fd714990ee2faf5b45ca1ffddeb62058ab133c4c8222768151a728641162",
+      "bytes": 154524,
+      "retrieved_or_created_utc": "2026-11-30T04:26:09.871481+00:00"
+    },
+    {
+      "path": "data/traces.json",
+      "url": "Manual source-image tracing; see README",
+      "sha256": "e199ad2f41d620aa002eeb0fc1ae78493fcdde5c2a720027d792b1b02feca94e",
+      "bytes": 2949
+    }
+  ],
+  "source_access_notes": [
+    "Thepaper Fig.10 image host returned an HTML error; no usable image is retained. Figure metadata and location discussion available in cached article HTML.",
+    "Nanjing official city-wall page fetched through web research; direct archival request returned HTTP 403. The Palace Museum PDF is retained.",
+    "Overpass endpoints timed out / rate limited; direct OSM API windows succeeded."
+  ]
+}

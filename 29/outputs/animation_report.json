@@ -1,0 +1,610 @@
+{
+  "canvas": [
+    1600,
+    2020
+  ],
+  "map_rect": [
+    80,
+    390,
+    1520,
+    1830
+  ],
+  "projection": "EPSG:32650",
+  "bounds": [
+    655380.0,
+    3534000.0,
+    681780.0,
+    3560400.0
+  ],
+  "grid_shape": [
+    440,
+    440
+  ],
+  "resolution_m": 60,
+  "periods": [
+    {
+      "name": "Six Dynasties Jiankang",
+      "date": "317\u2013589 \u00b7 Eastern Jin & Southern Dynasties",
+      "evidence": "SITES + INFERRED AXIS"
+    },
+    {
+      "name": "The Ming capital",
+      "date": "c.1386 \u00b7 Jingcheng / capital city wall",
+      "evidence": "CITY-WALL ENCLOSURE"
+    },
+    {
+      "name": "Republican Nanjing",
+      "date": "1932 revision \u00b7 1927 War Office base map",
+      "evidence": "SELECTED BUILT-UP PATCHES"
+    },
+    {
+      "name": "Modern Nanjing",
+      "date": "2020 \u00b7 GLAD v2 built-up land",
+      "evidence": "BUILT-UP LAND"
+    }
+  ],
+  "hold_ms": 2000,
+  "transition_ms": 700,
+  "loop_via_base": true,
+  "duration_ms": 10800,
+  "intended_frames": 60,
+  "label_behavior": "Hard switch at transition midpoint; text is drawn after map blending",
+  "geometry_behavior": "Only RGB opacity blend of fixed-position map layers; no coordinate interpolation",
+  "water_behavior": "Same 2020 water mask composited above all four periods",
+  "gif_sha256": "e1dd91b083cd5f7e33be4b4af2a933245818256470028cc7d8e3cffd1d8901f9",
+  "preview_sha256": "e294f1268f5fc92ee0c1c41df7e73c6529f6ff70f20084bb6f215fcf8c70f3b8",
+  "inputs": {
+    "data/ming_wall_enclosure_60m.tif": "cc2417419960eba6671b30eecf0b6fbd656b3b49a8a7af11c4a973c6e67588e5",
+    "data/republic_selected_blocks_60m.tif": "6a733e4a82040e0d8b7f633c145c3db613d75db0d3ee57d8e4d73a7e3ae9a124",
+    "data/glad_builtup_2020_60m.tif": "a89b94f81853a046b4ff705afd8a01e06f199c30c22991169201fcdec967a063",
+    "data/water_2020_60m.tif": "adb884ef9ef702f4125cc7fff430dbf0d2f317d5142ccffe774953a7bebc5e6b",
+    "data/evidence_utm50n.geojson": "cd2e9130388732919d14c65bc9d0a5d46f94c90b3d68903d58be373899102463"
+  },
+  "timeline": [
+    {
+      "start_ms": 0,
+      "duration_ms": 2000,
+      "kind": "hold",
+      "stage": 0,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 2000,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.07142857142857142,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 2050,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.14285714285714285,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 2100,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.21428571428571427,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 2150,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.2857142857142857,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 2200,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.35714285714285715,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 2250,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.42857142857142855,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 2300,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.5,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 2350,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.5714285714285714,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 2400,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.6428571428571429,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 2450,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.7142857142857143,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 2500,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.7857142857142857,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 2550,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.8571428571428571,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 2600,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 0.9285714285714286,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 2650,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 0,
+      "target": 1,
+      "t": 1.0,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 2700,
+      "duration_ms": 2000,
+      "kind": "hold",
+      "stage": 1,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 4700,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.07142857142857142,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 4750,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.14285714285714285,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 4800,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.21428571428571427,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 4850,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.2857142857142857,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 4900,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.35714285714285715,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 4950,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.42857142857142855,
+      "label_stage": 1
+    },
+    {
+      "start_ms": 5000,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.5,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 5050,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.5714285714285714,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 5100,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.6428571428571429,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 5150,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.7142857142857143,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 5200,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.7857142857142857,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 5250,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.8571428571428571,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 5300,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 0.9285714285714286,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 5350,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 1,
+      "target": 2,
+      "t": 1.0,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 5400,
+      "duration_ms": 2000,
+      "kind": "hold",
+      "stage": 2,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 7400,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.07142857142857142,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 7450,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.14285714285714285,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 7500,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.21428571428571427,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 7550,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.2857142857142857,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 7600,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.35714285714285715,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 7650,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.42857142857142855,
+      "label_stage": 2
+    },
+    {
+      "start_ms": 7700,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.5,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 7750,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.5714285714285714,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 7800,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.6428571428571429,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 7850,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.7142857142857143,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 7900,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.7857142857142857,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 7950,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.8571428571428571,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 8000,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 0.9285714285714286,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 8050,
+      "duration_ms": 50,
+      "kind": "crossfade",
+      "source": 2,
+      "target": 3,
+      "t": 1.0,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 8100,
+      "duration_ms": 2000,
+      "kind": "hold",
+      "stage": 3,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 10100,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.07142857142857142,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 10150,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.14285714285714285,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 10200,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.21428571428571427,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 10250,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.2857142857142857,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 10300,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.35714285714285715,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 10350,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.42857142857142855,
+      "label_stage": 3
+    },
+    {
+      "start_ms": 10400,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.5,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 10450,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.5714285714285714,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 10500,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.6428571428571429,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 10550,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.7142857142857143,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 10600,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.7857142857142857,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 10650,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.8571428571428571,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 10700,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 0.9285714285714286,
+      "label_stage": 0
+    },
+    {
+      "start_ms": 10750,
+      "duration_ms": 50,
+      "kind": "loop_via_base",
+      "source": 3,
+      "target": 0,
+      "t": 1.0,
+      "label_stage": 0
+    }
+  ],
+  "hold_rgb_sha256": [
+    "d13e3d352839548696b7b2eb57c0cfa5f97f6dfeea224ffcc1a410dff378e3e9",
+    "2ab913441620d211cb4398ce05399ae1de5043fea593487a81cc45f1cee4db4e",
+    "e24d73d0b25f362a416b6bcffa2e16da6e441d860a851acd56c74acd3e961ffc",
+    "4ec903f1e0369e526c42568b3051d8623fe1ce2e609bc502f0b24fc1e7689756"
+  ],
+  "label_rgb_sha256": [
+    "b5f2bf5413eb4b1960da1369d15de5bcc11a573db318b19348d26b038c3a1c6c",
+    "87eb528bc4284d02741cf471f3a99c365e26d8dfd347b703cb6356e68a756102",
+    "e6d29856c7f78cb6ff1d1067f7c092d1b05091388647ab329bc9e9f3b13a25a3",
+    "10905ad94d92a7601c675f5e42f6d0c41be3388a7ce91edac083ecb966473a3b"
+  ],
+  "base_map_rgb_sha256": "e27fadf8cd32656fe9bfe1ac25218e14e81ca9cfe3cc4bd86147f409f17057e0"
+}
