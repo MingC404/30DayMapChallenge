@@ -1,17 +1,4 @@
 {
-  "output": "outputs/linkedin/30daymapchallenge_2026_ming_cao.png",
-  "size": [
-    2400,
-    3660
-  ],
-  "title": "30DayMapChallenge 2026 \u00b7 Ming Cao",
-  "grid": [
-    4,
-    6
-  ],
-  "square_pixels": 580,
-  "gutter_pixels": 8,
-  "margin_pixels": 28,
   "selected_days": [
     "01",
     "02",
@@ -38,11 +25,6 @@
     "29",
     "30"
   ],
-  "omitted": {
-    "10": "Sparse heritage points and fine labels lose geographic legibility in a small square.",
-    "16": "Thin disruption routes and large annotation areas are less legible; Day 24 retains a clearer network.",
-    "17": "Dark navigation-light points and subtle coastlines are difficult to distinguish at phone tile size without changing the original colors."
-  },
   "artwork": [
     {
       "day": "01",
@@ -55,10 +37,7 @@
         130,
         800,
         850
-      ],
-      "omitted_reason": null,
-      "row": 1,
-      "column": 1
+      ]
     },
     {
       "day": "02",
@@ -71,10 +50,7 @@
         220,
         1990,
         1200
-      ],
-      "omitted_reason": null,
-      "row": 1,
-      "column": 2
+      ]
     },
     {
       "day": "03",
@@ -87,10 +63,7 @@
         140,
         1160,
         430
-      ],
-      "omitted_reason": null,
-      "row": 1,
-      "column": 3
+      ]
     },
     {
       "day": "04",
@@ -103,10 +76,7 @@
         220,
         970,
         1020
-      ],
-      "omitted_reason": null,
-      "row": 1,
-      "column": 4
+      ]
     },
     {
       "day": "05",
@@ -119,10 +89,7 @@
         300,
         1490,
         840
-      ],
-      "omitted_reason": null,
-      "row": 2,
-      "column": 1
+      ]
     },
     {
       "day": "06",
@@ -135,10 +102,7 @@
         85,
         1110,
         735
-      ],
-      "omitted_reason": null,
-      "row": 2,
-      "column": 2
+      ]
     },
     {
       "day": "08",
@@ -151,10 +115,7 @@
         215,
         685,
         835
-      ],
-      "omitted_reason": null,
-      "row": 2,
-      "column": 3
+      ]
     },
     {
       "day": "09",
@@ -167,10 +128,7 @@
         225,
         795,
         875
-      ],
-      "omitted_reason": null,
-      "row": 2,
-      "column": 4
+      ]
     },
     {
       "day": "10",
@@ -183,8 +141,7 @@
         500,
         3800,
         2800
-      ],
-      "omitted_reason": "Sparse heritage points and fine labels lose geographic legibility in a small square."
+      ]
     },
     {
       "day": "11",
@@ -197,10 +154,7 @@
         160,
         890,
         760
-      ],
-      "omitted_reason": null,
-      "row": 3,
-      "column": 1
+      ]
     },
     {
       "day": "12",
@@ -213,10 +167,7 @@
         125,
         980,
         925
-      ],
-      "omitted_reason": null,
-      "row": 3,
-      "column": 2
+      ]
     },
     {
       "day": "14",
@@ -229,10 +180,7 @@
         155,
         550,
         555
-      ],
-      "omitted_reason": null,
-      "row": 3,
-      "column": 3
+      ]
     },
     {
       "day": "15",
@@ -245,10 +193,7 @@
         380,
         2190,
         1980
-      ],
-      "omitted_reason": null,
-      "row": 3,
-      "column": 4
+      ]
     },
     {
       "day": "16",
@@ -261,8 +206,7 @@
         300,
         930,
         1150
-      ],
-      "omitted_reason": "Thin disruption routes and large annotation areas are less legible; Day 24 retains a clearer network."
+      ]
     },
     {
       "day": "17",
@@ -275,8 +219,7 @@
         550,
         2250,
         2000
-      ],
-      "omitted_reason": "Dark navigation-light points and subtle coastlines are difficult to distinguish at phone tile size without changing the original colors."
+      ]
     },
     {
       "day": "19",
@@ -289,10 +232,7 @@
         225,
         1260,
         1025
-      ],
-      "omitted_reason": null,
-      "row": 4,
-      "column": 1
+      ]
     },
     {
       "day": "20",
@@ -305,10 +245,7 @@
         650,
         1750,
         2250
-      ],
-      "omitted_reason": null,
-      "row": 4,
-      "column": 2
+      ]
     },
     {
       "day": "21",
@@ -321,10 +258,7 @@
         345,
         1140,
         835
-      ],
-      "omitted_reason": null,
-      "row": 4,
-      "column": 3
+      ]
     },
     {
       "day": "22",
@@ -337,10 +271,7 @@
         30,
         1070,
         760
-      ],
-      "omitted_reason": null,
-      "row": 4,
-      "column": 4
+      ]
     },
     {
       "day": "23",
@@ -353,10 +284,7 @@
         210,
         1100,
         1110
-      ],
-      "omitted_reason": null,
-      "row": 5,
-      "column": 1
+      ]
     },
     {
       "day": "24",
@@ -369,10 +297,7 @@
         320,
         880,
         1100
-      ],
-      "omitted_reason": null,
-      "row": 5,
-      "column": 2
+      ]
     },
     {
       "day": "25",
@@ -385,10 +310,7 @@
         175,
         1320,
         1075
-      ],
-      "omitted_reason": null,
-      "row": 5,
-      "column": 3
+      ]
     },
     {
       "day": "26",
@@ -401,10 +323,7 @@
         460,
         1050,
         960
-      ],
-      "omitted_reason": null,
-      "row": 5,
-      "column": 4
+      ]
     },
     {
       "day": "27",
@@ -417,10 +336,7 @@
         280,
         900,
         1180
-      ],
-      "omitted_reason": null,
-      "row": 6,
-      "column": 1
+      ]
     },
     {
       "day": "28",
@@ -433,10 +349,7 @@
         160,
         965,
         1010
-      ],
-      "omitted_reason": null,
-      "row": 6,
-      "column": 2
+      ]
     },
     {
       "day": "29",
@@ -449,10 +362,7 @@
         290,
         1380,
         1410
-      ],
-      "omitted_reason": null,
-      "row": 6,
-      "column": 3
+      ]
     },
     {
       "day": "30",
@@ -465,12 +375,7 @@
         580,
         1140,
         1230
-      ],
-      "omitted_reason": null,
-      "row": 6,
-      "column": 4
+      ]
     }
-  ],
-  "color_adjustments": false,
-  "gallery_modified": false
+  ]
 }

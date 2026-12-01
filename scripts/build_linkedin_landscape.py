@@ -6,7 +6,7 @@ from PIL import Image,ImageDraw,ImageFont,ImageCms
 
 ROOT=Path(__file__).resolve().parent.parent
 OUT=ROOT/'outputs/linkedin';WORK=ROOT/'.work/linkedin-landscape';WORK.mkdir(parents=True,exist_ok=True)
-manifest=json.loads((OUT/'cover_manifest.json').read_text())
+manifest=json.loads((ROOT/'scripts/gallery_crop_sources.json').read_text())
 records={r['day']:r for r in manifest['artwork']};days=manifest['selected_days']
 assert len(days)==24 and days==sorted(days)
 paper=(247,243,235)

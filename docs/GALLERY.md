@@ -2,9 +2,11 @@
 
 ## Visual map index
 
-The native anchor-link grid below the introduction includes all 27 works with public artwork; the pending Day 13 card is excluded. Original-color 420 × 420 static WebP thumbnails live in `assets/thumbnails/` (about 594 KB total). Default grayscale, hover/focus color, title overlays and the active-state border are CSS only. The directory uses the cover crop boxes and representative GIF frames, including the three works omitted from the cover. Cover color grading and day-number overlays are not applied.
+The native anchor-link grid below the introduction includes all 27 works with public artwork; the pending Day 13 card is excluded. Desktop uses seven columns and four rows, with the final cell empty. Its width follows viewport height so the title, introduction and full directory fit common desktop screens, including 1280 × 600. Mobile retains three columns and hides the empty cell. Original-color 420 × 420 static WebP thumbnails live in `assets/thumbnails/` (about 594 KB total). Default grayscale, hover/focus color, title overlays and the active-state border are CSS only. The directory uses the square crop boxes and representative GIF frames in `scripts/gallery_crop_sources.json`, including the three works omitted from the cover. Cover color grading and day-number overlays are not applied.
 
 Rebuild thumbnails with `25/.venv/Scripts/python.exe scripts/build_gallery_thumbnails.py`, then run `node scripts/gallery_visual_index.cjs` to update the current complete gallery and its full-page template without rebuilding or changing existing cards. `node scripts/check_visual_index.cjs` checks desktop hover, Tab/Enter navigation, mobile single-tap jumps, square sizing and unchanged artwork. The general gallery renderer also applies the index to the public cards it renders. Existing scoped day updaters retain the directory. No commit, push or deployment.
+
+The final LinkedIn cover is `outputs/linkedin/30daymapchallenge_2026_ming_cao_landscape.png` (1500 × 1050). Reproduce it with `25/.venv/Scripts/python.exe scripts/build_linkedin_landscape.py`; all original sources, crop boxes and frame indices are retained. Superseded vertical and square cover exports, their obsolete builders and derived preview caches were removed after checking references; the cleanup audit is `outputs/linkedin/cleanup.json`. Current thumbnail assets and formal day artwork are retained.
 
 ## Day 27 / New Tool — Among the Giants
 

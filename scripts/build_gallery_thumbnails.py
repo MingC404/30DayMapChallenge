@@ -18,7 +18,7 @@ class Titles(HTMLParser):
         if tag=='article':self.day=None
 
 titles=Titles();titles.feed((ROOT/'docs/index.html').read_text(encoding='utf8'))
-records=json.loads((ROOT/'outputs/linkedin/cover_manifest.json').read_text())['artwork']
+records=json.loads((ROOT/'scripts/gallery_crop_sources.json').read_text())['artwork']
 OUT=ROOT/'docs/assets/thumbnails';OUT.mkdir(parents=True,exist_ok=True)
 profile=ImageCms.ImageCmsProfile(ImageCms.createProfile('sRGB')).tobytes()
 result=[]

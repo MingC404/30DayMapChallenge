@@ -1,0 +1,239 @@
+{
+    "reference_check":  "Checked gallery HTML, README, maintenance notes and current generation scripts. Source/frame/crop metadata was migrated to scripts/gallery_crop_sources.json before removing obsolete cover builders and manifests. All 27 current WebP thumbnails, final landscape cover, formal artwork and reproduction inputs are retained.",
+    "preserved":  [
+                      "scripts/gallery_crop_sources.json",
+                      "scripts/build_gallery_thumbnails.py",
+                      "scripts/build_linkedin_landscape.py",
+                      "docs/assets/thumbnails/index.json",
+                      "outputs/linkedin/30daymapchallenge_2026_ming_cao_landscape.png"
+                  ],
+    "removed":  [
+                    {
+                        "path":  "outputs/linkedin/30daymapchallenge_2026_ming_cao.png",
+                        "bytes":  6545162,
+                        "sha256":  "720b3e26f086ffefe380062c51efd1d8d441f3ac71abb579a964bafb8dbc69de"
+                    },
+                    {
+                        "path":  "outputs/linkedin/30daymapchallenge_2026_ming_cao_square.png",
+                        "bytes":  1255211,
+                        "sha256":  "44d42bd99dfcae120f778fd1860792968acb30507840667d20986ff7bfb0a915"
+                    },
+                    {
+                        "path":  "outputs/linkedin/30daymapchallenge_2026_ming_cao_square_v2.png",
+                        "bytes":  1123714,
+                        "sha256":  "822ff02644a7aee4bb85d445a615f0b7a71458739d5cc4e12ea1fd1ce9eee51c"
+                    },
+                    {
+                        "path":  "outputs/linkedin/30daymapchallenge_2026_ming_cao_square_v3.png",
+                        "bytes":  1264904,
+                        "sha256":  "1bafca761388764bb9191c65a5405fae743159247e33e0809b06c78e5cfebc62"
+                    },
+                    {
+                        "path":  "outputs/linkedin/cover_manifest.json",
+                        "bytes":  11692,
+                        "sha256":  "4266df2dc7f55576c8f09cc7f205176868f97254a65a9646d1bad9a82801aef8"
+                    },
+                    {
+                        "path":  "outputs/linkedin/square_cover_manifest.json",
+                        "bytes":  9558,
+                        "sha256":  "5c4f68a35d2f3ab16439329a718e12d02cb26214eb681d658288ad6779ab3988"
+                    },
+                    {
+                        "path":  "outputs/linkedin/square_cover_v2_manifest.json",
+                        "bytes":  10349,
+                        "sha256":  "80ed7578abb2c9486f6d73b08c64f9013802eb1d826f6b5fe341eb0e571fb49b"
+                    },
+                    {
+                        "path":  "outputs/linkedin/square_cover_v3_manifest.json",
+                        "bytes":  10295,
+                        "sha256":  "81fa90eb14afc8d18344bf76fdaa1162427026ed25d8459d1b7f30d13f49bea4"
+                    },
+                    {
+                        "path":  "scripts/build_linkedin_cover.py",
+                        "bytes":  6959,
+                        "sha256":  "8595ffd19fdf86a4d3d6d37c6415d49b565b6b164e1f73bf88abb27c2943afe0"
+                    },
+                    {
+                        "path":  "scripts/build_linkedin_square.py",
+                        "bytes":  3102,
+                        "sha256":  "33cf0a157117083cdb66fb870722bc68fde622f4bb92ba4a6a53ed486713a052"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/all-27-contact.png",
+                        "bytes":  1562087,
+                        "sha256":  "825275c89e724c809a32ff1df6b21af5a759731fc5e829a683efa30c6931f71d"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/all-27-square-review.png",
+                        "bytes":  978550,
+                        "sha256":  "fe9abb2c60a9dbdd8b764f98d9b8902a38dc0f4b7eabdcf6e0a5f69c6d25f515"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-01-source.png",
+                        "bytes":  372210,
+                        "sha256":  "48ad6511227390e3476f2b77f7f6e29e94a4cabec5e1daccb1c8a0b6349c7ee7"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-02-source.png",
+                        "bytes":  891917,
+                        "sha256":  "ac398c101c162aa499a38900a807db31cb350386e755c3a5963570535ad0404f"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-03-source.png",
+                        "bytes":  228344,
+                        "sha256":  "b8e875c6a9be52d2410a9d97539f31be07e814d6a3aed8ed688d99c135ba99b4"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-04-source.png",
+                        "bytes":  506884,
+                        "sha256":  "faf735399fb6456370dae8c4d61e9aacbf4d3c57fb85dca1da79625d3112a11a"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-05-source.png",
+                        "bytes":  81858,
+                        "sha256":  "45b5753e5fe08eae1aa5efc904443cdceed85166d481ea19b220e4730f57edc3"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-06-source.png",
+                        "bytes":  1293346,
+                        "sha256":  "3be2c0f0cb797e85bf03808c6b82e79cdcccb20c7d2b29de87adcbb743ecddb8"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-08-source.png",
+                        "bytes":  196913,
+                        "sha256":  "ea5462667806c9dc9ad9152e5647328ed39a9cffda8af211a88f7b4e536a37bf"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-09-source.png",
+                        "bytes":  568794,
+                        "sha256":  "b72f4c61d317c43178652d7a84342cb851c2e50973c45b75ebc3fa05b1fec3be"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-10-source.png",
+                        "bytes":  533692,
+                        "sha256":  "c75a52ddc623eb23ed78902d7b1b54aa978ffe0fcc63c77faf96c665b287c9dc"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-11-source.png",
+                        "bytes":  393460,
+                        "sha256":  "d9bf23d2e4838be5f251eaa932a03cff7140eef7692624d3f3e84505d7d06964"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-12-source.png",
+                        "bytes":  740253,
+                        "sha256":  "5fc1dd4170fd89ba9d301a1027556572cc9379c6626e50a8560e0aa5d32ef720"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-14-source.png",
+                        "bytes":  270448,
+                        "sha256":  "14233d293aac720519d20a4f950b03b50db4761fa479f2d2b5f846c6cb7b6c8c"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-15-source.png",
+                        "bytes":  632227,
+                        "sha256":  "c44672385f14bf2eed63a628a3a569162ce4fe6e8880ba0ab84628e005def3f3"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-16-source.png",
+                        "bytes":  150876,
+                        "sha256":  "a29d9cf0676740c39903424c851ae2a76491a0da7edb521e48d3b6cf463f1c80"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-17-source.png",
+                        "bytes":  539533,
+                        "sha256":  "4d9d20878dc076c4bb49406981f79aac8a7ba152aad8fc5cf910ef4a2c9c1214"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-19-source.png",
+                        "bytes":  649930,
+                        "sha256":  "605527a1044db3f87de48da8c7a656c76b2c70cf6fb634540351053693617eac"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-20-source.png",
+                        "bytes":  1297983,
+                        "sha256":  "97d7023458e705abde96160a18a99b4efc9d6b81548c352c44f15af5d8940bdf"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-21-source.png",
+                        "bytes":  573657,
+                        "sha256":  "8df102e32ee6bfa507a89a624d33708cfc352f281caefb3b320e08140c6813a8"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-22-source.png",
+                        "bytes":  195262,
+                        "sha256":  "b857917f50fae256037ee24d5aaccac9867ec8b34be4f2ec524772da5fb9d77a"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-23-source.png",
+                        "bytes":  357446,
+                        "sha256":  "18ee43bff60b29e85cf0e02872463c14a1dacf2bb4071f4463b7a1888e014f28"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-24-source.png",
+                        "bytes":  702764,
+                        "sha256":  "476c16f4097904bfe48afe288fb2f977ed7649bc1be7a3f2d6633ba6dc0e480a"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-25-source.png",
+                        "bytes":  173063,
+                        "sha256":  "a8a632df3e7acbf33d632db65f81ce0ee4537fa0099d8f39475e5c22b49140e5"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-26-source.png",
+                        "bytes":  182151,
+                        "sha256":  "823764b528de6f4012c635c7c93e6872c1ce1a9cd250a706e2be14010cb5a7d9"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-27-source.png",
+                        "bytes":  717205,
+                        "sha256":  "881411dd81e7bc8412a173412289be4fa8682c677a933f5d5a49052088eee8d9"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-28-source.png",
+                        "bytes":  702357,
+                        "sha256":  "caf89d7d22ff4cbe8901f8d568b5248d03ab234fe24a67be25a9475a8d15553b"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-29-source.png",
+                        "bytes":  156787,
+                        "sha256":  "1bdee88f1ae2fd8ba13eb845ce98c99483eb74f046d0948bddbec3b8e08f8713"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/day-30-source.png",
+                        "bytes":  2067456,
+                        "sha256":  "130bf37f29c42c98518e27de0286777b2177071f4a5ea1883d1f9d0048c5290b"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/inventory.json",
+                        "bytes":  13943,
+                        "sha256":  "9e9297589c177e71939d2509b3fede284a0a5961308aca101b0a57192c1b5812"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/phone-390.png",
+                        "bytes":  320229,
+                        "sha256":  "fa078a6a8f636bf4b2143e49d5a87c548c4576737a198115e9c6a96e65595da0"
+                    },
+                    {
+                        "path":  ".work/linkedin-cover/phone-480.png",
+                        "bytes":  460540,
+                        "sha256":  "34d933874cf05e2611282a5d7701c268fedf6e3e935fcff429fd8f93b6b279e3"
+                    },
+                    {
+                        "path":  ".work/linkedin-square/phone-390.png",
+                        "bytes":  225953,
+                        "sha256":  "523794f21e3b015755262a16e164a574483cd9d9915d1a358f81c7a40d54043c"
+                    },
+                    {
+                        "path":  ".work/linkedin-square/phone-480.png",
+                        "bytes":  326308,
+                        "sha256":  "849b72d1e7102f3754c4c83211dfa00a3fcc68da912ba8f2bbe97340d53ad013"
+                    },
+                    {
+                        "path":  ".work/linkedin-landscape/phone-450.png",
+                        "bytes":  207764,
+                        "sha256":  "bec60444d21c3d5e637a193749b56b10933ba95fcf2abd053e3dfa54a2443843"
+                    }
+                ],
+    "file_count":  45,
+    "bytes":  29513136
+}

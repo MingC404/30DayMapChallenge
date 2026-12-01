@@ -22,12 +22,15 @@ const strip=s=>s.replace(/\/\* VISUAL_INDEX_START \*\/[\s\S]*?\/\* VISUAL_INDEX_
   }
   assert(days.includes(10)&&days.includes(16)&&days.includes(17)&&days.includes(29)&&days.includes(30));
   const position=await nav.evaluate(e=>({before:e.previousElementSibling.className,after:e.nextElementSibling.className}));assert.deepEqual(position,{before:'intro',after:'gallery'});
-  for(const width of [1440,1024,390,320]){
-   await page.setViewportSize({width,height:1000});await nav.scrollIntoViewIfNeeded();
-   const size=await nav.evaluate(e=>({columns:getComputedStyle(e).gridTemplateColumns.split(' ').length,gap:getComputedStyle(e).gap,width:e.getBoundingClientRect().width}));
-   assert.equal(size.columns,width<=760?3:5);assert.equal(size.gap,'4px');assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  assert.equal(await nav.locator('.visual-index__empty').count(),1);
+  for(const [width,height] of [[1920,1080],[1440,900],[1366,768],[1280,720],[1280,600],[1024,768],[390,844],[320,740]]){
+   await page.setViewportSize({width,height});await page.evaluate(()=>scrollTo(0,0));
+   const size=await nav.evaluate(e=>({columns:getComputedStyle(e).gridTemplateColumns.split(' ').length,gap:getComputedStyle(e).gap,width:e.getBoundingClientRect().width,top:e.getBoundingClientRect().top,bottom:e.getBoundingClientRect().bottom}));
+   assert.equal(size.columns,width<=760?3:7);assert.equal(size.gap,'4px');assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+   if(width>760){assert(size.top>0&&size.bottom<=height-16,'Complete index must fit the first desktop viewport');assert((await page.locator('.intro').boundingBox()).y>=0);await page.screenshot({path:path.join(out,`first-screen-${width}-${height}.png`)});}
+   else {const b=await links.first().boundingBox();assert(b.width>=90);assert.equal(await nav.locator('.visual-index__empty').isVisible(),false)}
    for(const img of await nav.locator('img').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(e=>e.decode());assert.deepEqual(await img.evaluate(e=>[e.naturalWidth,e.naturalHeight]),[420,420]);const b=await img.boundingBox();assert(Math.abs(b.width-b.height)<.1)}
-   report.viewports.push({viewport_width:width,...size,no_overflow:true,square_tiles:true});
+   report.viewports.push({viewport_width:width,viewport_height:height,...size,no_overflow:true,square_tiles:true,complete_desktop_index_in_first_viewport:width>760});
   }
   await page.setViewportSize({width:1440,height:1000});await page.mouse.move(0,0);await page.goto(base);await page.keyboard.press('Tab');
   await page.waitForTimeout(200);assert.equal(await page.locator(':focus').getAttribute('href'),'#day-01');
