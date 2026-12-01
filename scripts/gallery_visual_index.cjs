@@ -7,8 +7,7 @@ function addVisualIndex(html){
  const thumbs=data.thumbnails.filter(t=>publicDays.includes(t.day)).sort((a,b)=>Number(a.day)-Number(b.day));
  if(thumbs.length!==publicDays.length)throw Error('A public gallery work is missing its static thumbnail');
  const links=thumbs.map((t,i)=>`<a class="visual-index__link" href="#day-${t.day}" aria-label="${esc(t.title)}"><img src="${t.path}" alt="" width="420" height="420" decoding="async"${i<5?'':' loading="lazy"'}><span class="visual-index__title" aria-hidden="true">${esc(t.title)}</span></a>`).join('\n');
- const empty=Array.from({length:(7-thumbs.length%7)%7},()=>'<span class="visual-index__empty" aria-hidden="true"></span>').join('');
- const nav=`<!-- VISUAL_INDEX_START -->\n<nav class="visual-index" aria-label="Visual map index">\n${links}\n${empty}</nav>\n<!-- VISUAL_INDEX_END -->`;
+ const nav=`<!-- VISUAL_INDEX_START -->\n<nav class="visual-index" aria-label="Visual map index">\n${links}\n</nav>\n<!-- VISUAL_INDEX_END -->`;
  const css=`/* VISUAL_INDEX_START */\n${fs.readFileSync(path.join(__dirname,'gallery_visual_index.css'),'utf8').trim()}\n/* VISUAL_INDEX_END */\n`;
  html=html.replace(/\/\* VISUAL_INDEX_START \*\/[\s\S]*?\/\* VISUAL_INDEX_END \*\/\r?\n?/g,'');
  html=html.replace(/<!-- VISUAL_INDEX_START -->[\s\S]*?<!-- VISUAL_INDEX_END -->\r?\n?/g,'');

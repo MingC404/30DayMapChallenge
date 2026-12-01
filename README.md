@@ -37,6 +37,6 @@ Third-party multilingual names and fields are preserved; see [language exception
 
 The collection is generated from `scripts/gallery_entries.json` with `node scripts/prepare_gallery.cjs`. Cover images open real interactive maps when available, otherwise full-size artwork. Day 07 remains unfinished and is omitted. Day 13 is present as a pending-release card; its restricted map and PNG are not in `docs/`. See [gallery maintenance](docs/GALLERY.md) and [review report](GALLERY_REVIEW.md).
 
-The visual directory contains all 27 publicly illustrated works: a viewport-height-aware 7 × 4 desktop grid (last cell empty), and three columns on phones. Update the complete existing page with `node scripts/gallery_visual_index.cjs`; check desktop first-screen fit and mobile navigation with `node scripts/check_visual_index.cjs`. Thumbnail and final-cover crops are recorded in `scripts/gallery_crop_sources.json`.
+The visual directory contains all 27 publicly illustrated works: a viewport-height-aware 9 × 3 desktop grid aligned with the title, and three columns on phones. Update the complete existing page with `node scripts/gallery_visual_index.cjs`; check desktop first-screen fit and mobile navigation with `node scripts/check_visual_index.cjs`. Thumbnail and final-cover crops are recorded in `scripts/gallery_crop_sources.json`.
 
 Final LinkedIn cover: [1500 × 1050 PNG](outputs/linkedin/30daymapchallenge_2026_ming_cao_landscape.png). Rebuild with `25/.venv/Scripts/python.exe scripts/build_linkedin_landscape.py`; [cleanup audit](outputs/linkedin/cleanup.json).

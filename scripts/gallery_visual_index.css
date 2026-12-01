@@ -1,7 +1,6 @@
 /* Static square navigation; artwork colors are preserved in the image assets. */
-.visual-index{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:0 auto 76px}
-.visual-index__empty{aspect-ratio:1;pointer-events:none}
-@media(min-width:761px){main:has(>.visual-index){margin-top:clamp(16px,3svh,32px)}main:has(>.visual-index)>.intro{margin-bottom:20px}.visual-index{width:min(100%,calc((100svh - 230px)*1.75 + 3px));margin-bottom:48px}}
+.visual-index{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;margin:0 0 76px}
+@media(min-width:761px){main:has(>.visual-index){margin-top:clamp(16px,3svh,32px)}main:has(>.visual-index)>.intro{margin-bottom:20px}.visual-index{width:min(100%,calc((100svh - 190px)*3 + 8px));margin-bottom:48px}}
 .visual-index__link{position:relative;display:block;aspect-ratio:1;min-width:0;overflow:hidden;background:var(--line);line-height:0;text-decoration:none;isolation:isolate}
 .visual-index__link img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter 160ms ease}
 .visual-index__link::after{content:"";position:absolute;inset:0;border:2px solid transparent;pointer-events:none;z-index:2}
@@ -11,5 +10,5 @@
 .visual-index__link:focus-visible::after{border-color:var(--focus)}
 .visual-index__link:focus-visible .visual-index__title{opacity:1}
 @media(hover:hover){.visual-index__link:hover img{filter:grayscale(0)}.visual-index__link:hover::after{border-color:var(--focus)}.visual-index__link:hover .visual-index__title{opacity:1}}
-@media(max-width:760px){.visual-index{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-bottom:50px}.visual-index__empty{display:none}.visual-index__title{padding:18px 8px 8px}}
+@media(max-width:760px){.visual-index{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-bottom:50px}.visual-index__title{padding:18px 8px 8px}}
 @media(prefers-reduced-motion:reduce){.visual-index__link img,.visual-index__title{transition:none}}
