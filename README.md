@@ -26,6 +26,8 @@ Maps and spatial illustrations by **Ming Cao**.
 | 26 / Water | Looking for the Falls | [GIF](26/enfield/outputs/looking_for_the_falls_enfield_preview.gif) / [Static PNG](26/enfield/outputs/looking_for_the_falls_enfield_overview.png) / [Notes](26/README.md) / [Personal collection](docs/index.html#day-26) |
 | 27 / New Tool | Among the Giants | [GIF](27/outputs/among_the_giants_summit_mist.gif) / [Static PNG](27/outputs/among_the_giants_final.png) / [Notes](27/README.md) / [Personal collection](docs/index.html#day-27) |
 | 28 / Senses: Feeling | The Wanderer | [GIF](28/the_wanderer.gif) / [Static PNG](28/the_wanderer.png) / [Notes](28/README.md) / [Personal collection](docs/index.html#day-28) |
+| 29 / Raster | Nanjing, Layer by Layer | [GIF](29/outputs/nanjing_layer_by_layer.gif) / [Static PNG](29/outputs/nanjing_layer_by_layer_modern.png) / [Notes](29/README.md) / [Personal collection](docs/index.html#day-29) |
+| 30 / Pen & Paper | Oilfield Childhood | [PNG](30/d30-oilfield-plan-sketch-v5.png) / [Notes](30/README.md) / [Personal collection](docs/index.html#day-30) |
 
 Numbered folders contain each map's scripts and outputs. Shared original data, metadata and licenses are in `data_raw/`; generated web pages are in `docs/`. Each day's README identifies its sources and limits. Maps use NYC Open Data, OpenStreetMap, institutional collections and other credited sources; data timestamps do not imply current field verification.
 

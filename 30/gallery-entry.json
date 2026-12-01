@@ -1,0 +1,25 @@
+{
+  "day": "30",
+  "theme": "Pen & Paper",
+  "title": "Oilfield Childhood",
+  "author": "Ming Cao",
+  "credits": "By Ming Cao",
+  "description": "A memory map of growing up in the Huabei Oilfield. Pumpjacks stood in wheat fields, beside family housing compounds, and near parks. Schools, hospitals, and industrial sites were all part of the landscape I knew as a child.",
+  "tools": [
+    "AI-assisted drawing",
+    "Pen & paper study"
+  ],
+  "evidence": [
+    "30/README.md",
+    "30/d30-v5-imagegen-prompt.txt"
+  ],
+  "media": [
+    {
+      "source": "30/d30-oilfield-plan-sketch-v5.png",
+      "path": "assets/30/oilfield_childhood.png",
+      "label": "Full-size PNG",
+      "alt": "Black-and-white overhead memory map of Huabei Oilfield, with family housing, school, hospital, wheat fields, park, drilling site, refinery and three pumpjacks."
+    }
+  ],
+  "downloads": []
+}

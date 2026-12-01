@@ -24,6 +24,11 @@ wall=Polygon([world(p) for p in T['wall']]);assert wall.is_valid
 patches=[Polygon([world(p) for p in v['points']]) for v in T['built_patches']]
 def mask(shapes):return rasterize([(mapping(g),1) for g in shapes],out_shape=(N,N),transform=TF,dtype='uint8')
 ming=mask([wall]);republic=mask(patches)
+review=D/'republic_revision_utm50n.geojson'
+if review.exists():
+ reviewed=json.loads(review.read_text(encoding='utf8'))['features']
+ extra=rasterize([(f['geometry'],1) for f in reviewed if f['properties']['role']=='selected_built_up_patch'],out_shape=(N,N),transform=TF,dtype='uint8')
+ republic=np.maximum(republic,extra)
 with rasterio.open(S/'glad_2020_native.tif') as src:
  native=src.read(1);modern=np.zeros((N,N),np.uint8);water=np.zeros_like(modern);valid=np.zeros_like(modern)
  for a,b in [((native==250).astype('uint8'),modern),(((native==207)).astype('uint8'),water),(np.ones_like(native),valid)]:

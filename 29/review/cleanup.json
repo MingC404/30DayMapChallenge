@@ -1,0 +1,872 @@
+{
+    "reference_audit":  "Checked current scripts, README files and gallery registry. Animation checks read outputs/*.npz, not temporary frames. Downloaded tiles are reconstructible caches; original source mosaics and metadata remain. D30 v3/v4 are edit inputs and retained. D29 comparison/before images are referenced and retained.",
+    "removed_files":  [
+                          {
+                              "path":  "29/.work/animation/contact_sheet.png",
+                              "bytes":  69825,
+                              "sha256":  "5e2fe8e1da411c5565588b8ec7804e4561153da2eaa13beeaba0e97a78852719"
+                          },
+                          {
+                              "path":  "29/.work/animation/expected_0.png",
+                              "bytes":  89740,
+                              "sha256":  "ea87f5a363bd4e1d5a7b06cc55bb10242c0c8b7d560f8c355add8959f8f53293"
+                          },
+                          {
+                              "path":  "29/.work/animation/expected_1.png",
+                              "bytes":  90827,
+                              "sha256":  "f688ad8387b58979b2441c7ae8a40b81d926a5b13cc3fc22c040592a68a1c655"
+                          },
+                          {
+                              "path":  "29/.work/animation/expected_2.png",
+                              "bytes":  90086,
+                              "sha256":  "7a499e32d94c3e1426d9a104d51b23ab45643944ea8f5d25e8042c50154f77c4"
+                          },
+                          {
+                              "path":  "29/.work/animation/expected_3.png",
+                              "bytes":  121250,
+                              "sha256":  "34b43ed36dcf9c077ca672c80f9f1a592ab34ca82a93868cca58dc2a1b4670ed"
+                          },
+                          {
+                              "path":  "29/.work/animation/expected_base.png",
+                              "bytes":  88990,
+                              "sha256":  "91ab33274dc6a2ea84f57b1eb6c8904b4189edd71dfd20cbff71fc58cbf589ee"
+                          },
+                          {
+                              "path":  "29/.work/animation/modern_pixel_detail.png",
+                              "bytes":  5432,
+                              "sha256":  "16a5027ea2bac63eadeb5576d115cb570a3cc372ce36b3345954faedd350f9b4"
+                          },
+                          {
+                              "path":  "29/.work/animation/phase_1.png",
+                              "bytes":  132320,
+                              "sha256":  "f69253276217512476a9fe6c8d8bdeb9a3ffc0459ed494584e967b6d6f0d2f7d"
+                          },
+                          {
+                              "path":  "29/.work/animation/phase_2.png",
+                              "bytes":  138822,
+                              "sha256":  "6ee5320d6eaae138990bd8027119ee909588a43738268d3ea52d5c5d455ee5fd"
+                          },
+                          {
+                              "path":  "29/.work/animation/phase_3.png",
+                              "bytes":  168440,
+                              "sha256":  "b813b3fe777cd270ac26106a8087e14598d85faa9e7a2e5096fe46ce75d0ee84"
+                          },
+                          {
+                              "path":  "29/.work/animation/phase_4.png",
+                              "bytes":  450858,
+                              "sha256":  "e73b0129b2268b399c1351b2295fc9b4039c2fff657eef6b3810b3c8bb4dfb8c"
+                          },
+                          {
+                              "path":  "29/.work/animation/reveal_review.png",
+                              "bytes":  426536,
+                              "sha256":  "224d18a0d4e1c62c633a641f23ddd40897fd33367436cbf94e2ec549e1764e27"
+                          },
+                          {
+                              "path":  "29/.work/animation/water_check_mask.npy",
+                              "bytes":  2560128,
+                              "sha256":  "da30e8f9992db76ecf3900b7eb686643a8e501fabc61d92422762cade516f6c9"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13593_6645.png",
+                              "bytes":  18547,
+                              "sha256":  "f1e0a7d5c979fbe72ca463a90ac878d653e51c0cae22a40e28cbb0454bfb25d9"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13593_6646.png",
+                              "bytes":  72023,
+                              "sha256":  "c4bd346ce3c514cd00508cc067825981e255498be4319a4ea81196aba2fdfa24"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13593_6647.png",
+                              "bytes":  71552,
+                              "sha256":  "74f57e68e9111d8e5acb61ff3a06a5e0e2fe32b36d357d6179b2becd4358644d"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13593_6648.png",
+                              "bytes":  68101,
+                              "sha256":  "276c41d80d7ad0f714105216a8a6c84a84a5455a68441d376bb6952d49b1605e"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13593_6649.png",
+                              "bytes":  82312,
+                              "sha256":  "702cf4dafd1405f98e4474b3ee8ef24a379404df38cd1f8b559d7cd42feeda43"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13593_6650.png",
+                              "bytes":  97280,
+                              "sha256":  "e5a7c211d01dce1c2155608ddac3fcb04d1428aa31ca3daa694a4ea9d1e2199f"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13593_6651.png",
+                              "bytes":  83481,
+                              "sha256":  "58379d65ab124a59b74484a16250dff1d6aea439a8923ca3647fd72064201509"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13593_6652.png",
+                              "bytes":  85068,
+                              "sha256":  "2b69f9720112c3cd21c9ea3db3822ca7d61036520d81227d822cd83b9ca3e141"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13593_6653.png",
+                              "bytes":  34812,
+                              "sha256":  "78e2112c03dcfe87a394bd7232387d78f72f50145f4bb6d396f96748ea55c23c"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13594_6645.png",
+                              "bytes":  14326,
+                              "sha256":  "ee2508f5324ea3535701d697a717ce621787402dfa0e7ad9c9808e3d0a7b44bc"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13594_6646.png",
+                              "bytes":  82549,
+                              "sha256":  "d3ef1f81fcd5cb18c71eb6131f9d6ccbcdf50c2dd3d14fd5ff399ab90562fb09"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13594_6647.png",
+                              "bytes":  82384,
+                              "sha256":  "482e6a434c8ee345cdb85a628065309f92ae3bea5ca600b2f90c17a26f338979"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13594_6648.png",
+                              "bytes":  104624,
+                              "sha256":  "48406bd1ff9ae201c5d3c42ef9078cee483c991be3688ff3e76f873e1638e288"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13594_6649.png",
+                              "bytes":  113414,
+                              "sha256":  "771114f145b460643d20c7eaee0fefd4b90fc4466bb81d751d2c35de9c03fc99"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13594_6650.png",
+                              "bytes":  107565,
+                              "sha256":  "0b6aefed1d6743a75bde953d87eefdb67d4feaca7f466c61ba8ac9580d713216"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13594_6651.png",
+                              "bytes":  104452,
+                              "sha256":  "b1a805642d00c9f848fb8da0f83c7033d2e23dd556b45d4acec15f420ac1e27c"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13594_6652.png",
+                              "bytes":  95691,
+                              "sha256":  "53440151ea07f2342a57ced30209a8d3afbbd65d52d8767f0a8e779723aa5c3a"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13594_6653.png",
+                              "bytes":  44355,
+                              "sha256":  "f3779410908675c8371cc7e821d9eef841fd4826a23b2cf34905c43396753367"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13595_6645.png",
+                              "bytes":  11080,
+                              "sha256":  "e1d1fe00f0a6715f1c4a6d5116e10d74d7472534a19e22f09a12c429843649c0"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13595_6646.png",
+                              "bytes":  87055,
+                              "sha256":  "f3f3463a36a636536e4ecb5c413462b3d37e2d3e1ca46a777a62c9060d703532"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13595_6647.png",
+                              "bytes":  108272,
+                              "sha256":  "1283dbcaf6f4a7db8e51b6a0e781cded0ba7f082477dea1e50b40993b8cc070c"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13595_6648.png",
+                              "bytes":  121637,
+                              "sha256":  "ae926fa76f3d4e734a93e36b9c1b4f097becdb225bcdcc735573f115d8d828a9"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13595_6649.png",
+                              "bytes":  108146,
+                              "sha256":  "dfad4c6d7ccc94cbfe2bbffeb3a91bfe6d4bf3670a1577c86be8a8885e759c7e"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13595_6650.png",
+                              "bytes":  93293,
+                              "sha256":  "2b02f6da2d3236a939880bbe54eedeb193dd2bab0385b9cb7f2a009cb0e90c08"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13595_6651.png",
+                              "bytes":  96549,
+                              "sha256":  "e3eea72cbe0f28f73fd4707b0a477aad9f3d69c48c57d98fea6cf477cb7c4941"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13595_6652.png",
+                              "bytes":  70623,
+                              "sha256":  "2cd8f0b491f4030965f2862af272cbe928c1574a1fb92129f981f50ba4dfa214"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13595_6653.png",
+                              "bytes":  39546,
+                              "sha256":  "92af147a39b845aba3083245aa199713e8ae7a0e3ffdc8ddc6a5bb7f03df6714"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13596_6645.png",
+                              "bytes":  8490,
+                              "sha256":  "bb81799ee2a155db656d307c0426cf24f964b844800c603ce8617946dab1e92e"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13596_6646.png",
+                              "bytes":  103667,
+                              "sha256":  "dfa04790d790f349b09c6e812f6407eb0f92781ef8e08d9e39883e18f09965fc"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13596_6647.png",
+                              "bytes":  117974,
+                              "sha256":  "363a748cc4b28def545980bb7c606b865b4ca49467f7fb6fbf68f44772522695"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13596_6648.png",
+                              "bytes":  121523,
+                              "sha256":  "420f08af5778b8bcf83f6260e8056531c51e4aa5b95621b43d16c16ae19fdc92"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13596_6649.png",
+                              "bytes":  130936,
+                              "sha256":  "42eda50a919496dbafd99ed671096d238cfb36c13cadc5550b5bf7d6c9dbca44"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13596_6650.png",
+                              "bytes":  115103,
+                              "sha256":  "836dd3db2dba34c4b0e3d01fd2fd6b8263f74b1890706c82f074134b7c5b903b"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13596_6651.png",
+                              "bytes":  107867,
+                              "sha256":  "16affd2db532fd64afb413fae81585462b70e21a98ed9f5e485ea118c3fcb9ca"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13596_6652.png",
+                              "bytes":  89949,
+                              "sha256":  "eab1c65da699e9df4d99d0e8e9c7935fc8ba7a58e8c5bc0614f8e59b06d2728c"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13596_6653.png",
+                              "bytes":  43518,
+                              "sha256":  "a7121a637ded42c662143aa6df2c423aca894a89caebeb3c9f5a28359d6d4ad8"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13597_6645.png",
+                              "bytes":  6638,
+                              "sha256":  "e02980f4f10e2e6664b9791533bab19a81a3371a2411fc0bb798bfcda321dc64"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13597_6646.png",
+                              "bytes":  97475,
+                              "sha256":  "51efa513d8425130617fe1c595d18a615abb982c2ca78f1458ba0708a5592bfa"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13597_6647.png",
+                              "bytes":  110820,
+                              "sha256":  "68a6d76c8fa7cea90c866974b37dcc00a6faf06fa65ae11371e75e5edba8bfc5"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13597_6648.png",
+                              "bytes":  104787,
+                              "sha256":  "4cda88c2fba3c20a70b032b1daeb675967729de7316a1f7677a45be62769684e"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13597_6649.png",
+                              "bytes":  119329,
+                              "sha256":  "f7c1a7ae433a1c9e642c2a823c74d35ab82eca46c1f08134b598c4adebb27ef5"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13597_6650.png",
+                              "bytes":  124397,
+                              "sha256":  "fe9058144024b6194d2ade4fe4eb3def44946959883dc900e249b42e9e322127"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13597_6651.png",
+                              "bytes":  146338,
+                              "sha256":  "701f907e8583c4000162ab17dffaceb96e3093efe100c7239fa0eb8cb0e0175e"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13597_6652.png",
+                              "bytes":  141437,
+                              "sha256":  "ea46fc5eea6ba0e09621993e527b774bac4d726065c6148fb9c3b5982cb160e5"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13597_6653.png",
+                              "bytes":  49033,
+                              "sha256":  "2cd96fffef612c3fde2c35c83b173a591ce4b55f5648f9821e227788e78fe7a3"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13598_6645.png",
+                              "bytes":  3691,
+                              "sha256":  "ff175d39368d51e7c6aea3da83de1cf0243f36f6438fa6a1556fb2ba34706d7e"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13598_6646.png",
+                              "bytes":  99538,
+                              "sha256":  "654c837888d4ab76aca83fdc31d33afb68311fe025dcb3f84b5270ef2f8e500f"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13598_6647.png",
+                              "bytes":  100356,
+                              "sha256":  "e15d42a9a396118f28c1e13fbc3f935c4637ac1b8cc181b307b57a8ad79b5e58"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13598_6648.png",
+                              "bytes":  105242,
+                              "sha256":  "aa94bc87bc1575d3c1a8e5716ba94b00e0b92b2aeb0b3dc1f45012896f64c07f"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13598_6649.png",
+                              "bytes":  120414,
+                              "sha256":  "307fe3183ff56499f36722f0fb76fb5ac5a266d198241bef82caf000a1675753"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13598_6650.png",
+                              "bytes":  126631,
+                              "sha256":  "86130781c583c4b7c0a45da80ce6a8324db3344446f3178b3e0ec14ceb068182"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13598_6651.png",
+                              "bytes":  140036,
+                              "sha256":  "34711897747f2389a5127b18f4fd612a630faf4081e8aec4aeb0585f637e437e"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13598_6652.png",
+                              "bytes":  125571,
+                              "sha256":  "e7210c56f8e8577a3abe14220ea4a59ba7947555f6a4818ef5e5d2c19c5818b7"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13598_6653.png",
+                              "bytes":  50450,
+                              "sha256":  "397690447ec398bd50d6857d3d64e42efb5fee16f0dc06681d5e6817ae6e8bbe"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13599_6645.png",
+                              "bytes":  807,
+                              "sha256":  "3149fd73809b3b8daa6cb425af8fcc3a7deada1e5048ef1f06ee68384b6f8cac"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13599_6646.png",
+                              "bytes":  87852,
+                              "sha256":  "6ffe14dc69110ef00e7df1fa3371355d6a65a5ac4af9c728e4edbb7176a84f51"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13599_6647.png",
+                              "bytes":  97865,
+                              "sha256":  "d36d6727e626b3f7753a53d0fe085236dc01408df5dd604fe11f4ea13110f670"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13599_6648.png",
+                              "bytes":  108172,
+                              "sha256":  "3f0b9b42b4053a16277b1a91bfa536190500bdf370ed6bd459d3db2dd0def1e3"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13599_6649.png",
+                              "bytes":  120587,
+                              "sha256":  "b08d0198b7e7de087875814ea93d67ccc91f75eea043983055eb0b5bb8318d30"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13599_6650.png",
+                              "bytes":  108984,
+                              "sha256":  "e162b0eabf9a20bb72501b0759a8ad1c8e3004da2886e8d25824b4c95614bb0c"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13599_6651.png",
+                              "bytes":  119210,
+                              "sha256":  "4540233a7f4b7827f837cb9f0c3b663877beeae218ec0ad043fc77d12c96a44d"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13599_6652.png",
+                              "bytes":  107763,
+                              "sha256":  "dbe82f7bd2e16d4f516955f3209b320b47ce0787b93bc5a0169be7f33d90cc2f"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13599_6653.png",
+                              "bytes":  51709,
+                              "sha256":  "5050eafb93ad06c8bdc7b4eaaff9325db42f5b20bc1590ef0ce2e71579dfbaee"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13600_6645.png",
+                              "bytes":  807,
+                              "sha256":  "3149fd73809b3b8daa6cb425af8fcc3a7deada1e5048ef1f06ee68384b6f8cac"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13600_6646.png",
+                              "bytes":  82470,
+                              "sha256":  "70b912e9cc98fb2f6acc73569098395ff824f128730b347f6b068bf6ffa13698"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13600_6647.png",
+                              "bytes":  103019,
+                              "sha256":  "49e99243a564b0e9222f1ddc82b9e1b552a0627b39854c0c563eb6fab809ebc7"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13600_6648.png",
+                              "bytes":  110814,
+                              "sha256":  "79568b3132b8e8bbfd72b41ff1685ce60e71eae9192fef753eed3957ffa043c6"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13600_6649.png",
+                              "bytes":  130056,
+                              "sha256":  "69acbb308940cbb941932aba9a543925ac4209d8b9cda950c604919246427362"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13600_6650.png",
+                              "bytes":  109776,
+                              "sha256":  "fae0d7c6929fa622366664465d67df6b55bfd21b6b4819d4c8987aeeca05c023"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13600_6651.png",
+                              "bytes":  97230,
+                              "sha256":  "5843bdc120d6edfb21f2c13808e8dd6c86c18dd38b74558838806cac740b6e6b"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13600_6652.png",
+                              "bytes":  107455,
+                              "sha256":  "69715312a27f810d4ec5eebd0e038a98d84e036ed1deee492790351ede78723a"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13600_6653.png",
+                              "bytes":  60286,
+                              "sha256":  "92ba2ffd0d6666ffa59016aed8c5ad45cbf2e6dd2c0f2220fbfd2d3bb3098546"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13601_6645.png",
+                              "bytes":  807,
+                              "sha256":  "3149fd73809b3b8daa6cb425af8fcc3a7deada1e5048ef1f06ee68384b6f8cac"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13601_6646.png",
+                              "bytes":  78340,
+                              "sha256":  "b178943c234a41b34fd25636d17ea4c34028ddc81621fd6ee4d26f58a488647f"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13601_6647.png",
+                              "bytes":  108713,
+                              "sha256":  "2ee0577b45f60b7b7dad7d9619f33d9b272f4ea9d03eeea4b93b5ad73ec6da99"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13601_6648.png",
+                              "bytes":  108965,
+                              "sha256":  "02ef026974875923b15d89673254f001080cfb646055ea466e945ae9f01a1908"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13601_6649.png",
+                              "bytes":  122727,
+                              "sha256":  "8b27398191c67251f3efdead3c5833bb8c8c7e016166bd20fa09c24e1897b354"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13601_6650.png",
+                              "bytes":  114172,
+                              "sha256":  "966a06442f28f3a0e6c96e764cd8e304947d6a862e324b21d0dc52565458bdeb"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13601_6651.png",
+                              "bytes":  105924,
+                              "sha256":  "8622e0a33cda5d58a75c967cdf49f469bb56a144039dc55ab10758732f197624"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13601_6652.png",
+                              "bytes":  104548,
+                              "sha256":  "99d67a7b1355c4e8b7b85527533075c9abe7345160c6144ad214de54a0c8afbd"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13601_6653.png",
+                              "bytes":  70504,
+                              "sha256":  "4cfe4a9d3511b4a6478de832b4382857c24b6a834d454816904e1133757490bb"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13602_6645.png",
+                              "bytes":  814,
+                              "sha256":  "a65bc7108fee3b9c440bd7487c14cb7255572b9da45113c0ef56e1567b51832d"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13602_6646.png",
+                              "bytes":  66139,
+                              "sha256":  "0a5c38c12c24cbcc9c97463f5863ae9efcbf1a5df6f573e6a95c5b1216c17e87"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13602_6647.png",
+                              "bytes":  80737,
+                              "sha256":  "2d8d5c8df0ec63a809c54d1a2faf4a22ac5629b5e49593834775b63f333a61d4"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13602_6648.png",
+                              "bytes":  79177,
+                              "sha256":  "c75ea8a272fcc141050262c4f55e68bcc8499e24381b5c5b57b0f9e1fb8413fb"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13602_6649.png",
+                              "bytes":  77975,
+                              "sha256":  "4d3391180f62a74e6e0346cb71a1ba5d3c0760f6fcad5d7415c70cc5e05f6024"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13602_6650.png",
+                              "bytes":  78755,
+                              "sha256":  "dae39425335ad324b21eb705fa0fff323fb79af74d888b16313310b903e1fb60"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13602_6651.png",
+                              "bytes":  75071,
+                              "sha256":  "3c067c4fa7d1f029113be9ab30846d478ba4dca038899b108ccbc45038be1223"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13602_6652.png",
+                              "bytes":  66013,
+                              "sha256":  "197068bbbcc4e82d43faf5eaa2cb7a447eac91f31a0e3be7d06ec41df385140e"
+                          },
+                          {
+                              "path":  "29/.work/tiles/1932_14_13602_6653.png",
+                              "bytes":  49945,
+                              "sha256":  "2e905433697872db223e1a44d16af2e8e42c5501ed9aa24d9fb5a12dca044d04"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13593_6645.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13593_6646.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13593_6647.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13593_6648.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13593_6649.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13593_6650.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13593_6651.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13593_6652.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13593_6653.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13594_6645.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13594_6646.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13594_6647.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13594_6648.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13594_6649.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13594_6650.png",
+                              "bytes":  199,
+                              "sha256":  "756ff485842df127a3eb2a1ef5b949383d10e067dd792ceb115276a0f34fc39a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13595_6647.png",
+                              "bytes":  5415,
+                              "sha256":  "0a473c948b7545a8e9a99e03e17197c603fa5e958ca0757e16548c5dbc0e5deb"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13595_6648.png",
+                              "bytes":  27763,
+                              "sha256":  "dfa8e178cb3e54472d78850496fc22c8aaeb857859c0d910628172ff12b73522"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13595_6649.png",
+                              "bytes":  18967,
+                              "sha256":  "abe73665e0b1f7656be8b09b31b6e8df3c7786dc2ff3a06647caab9b6aa3384a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13595_6650.png",
+                              "bytes":  8581,
+                              "sha256":  "6f5a930cac9c3896e1453bf26f7040ebc242969eb25a4fe27e46d8316147d669"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13595_6651.png",
+                              "bytes":  1196,
+                              "sha256":  "06712bf2031c2773cb9f1270cd49b047b280a05cef1b4f7fae49589f56b50aea"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13595_6652.png",
+                              "bytes":  801,
+                              "sha256":  "c05b92f0c67df1b4c99552310a55764492d6e80d0c50f55239a25c28c8d3ef95"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13595_6653.png",
+                              "bytes":  801,
+                              "sha256":  "c05b92f0c67df1b4c99552310a55764492d6e80d0c50f55239a25c28c8d3ef95"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13596_6647.png",
+                              "bytes":  22782,
+                              "sha256":  "0bec9fe398d6f9b39a17c1796f3f4e877a95279752525825416d019ec9f067ea"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13596_6648.png",
+                              "bytes":  141578,
+                              "sha256":  "74df254f96416ed32e631dd52bdd1ebf5f53c24ad8a3081fbded1a8fd0706292"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13596_6649.png",
+                              "bytes":  183378,
+                              "sha256":  "c968488e9ecaef6532cd14578ced86d58a048de39650310925e372dfdda5c0ea"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13596_6650.png",
+                              "bytes":  175791,
+                              "sha256":  "b7ba137038d0697c62cb689f86ad8860b557c008bfb8a719a9141a98555d9982"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13596_6651.png",
+                              "bytes":  163239,
+                              "sha256":  "04b70d8d47a9cd7453f1c4b25f271f62ac0a1f67a9f4916a62b8b8287ade5d6f"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13596_6652.png",
+                              "bytes":  170757,
+                              "sha256":  "029850ad368383494a76e5e8a3300155498a06010e579424185fd6074eeb3d00"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13596_6653.png",
+                              "bytes":  61874,
+                              "sha256":  "f1867075993dbf06050ef4defa944032fe6a5c1eb12bc031eb6b1146ea2f28fc"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13597_6647.png",
+                              "bytes":  33023,
+                              "sha256":  "19d3b632423c4a9c9a79bbf8a76bff383beacee1b1b31c826592dfc5780338bb"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13597_6648.png",
+                              "bytes":  147658,
+                              "sha256":  "26b687bad07e11e7db635e7058b3c494c503c97468d3142b5b251e22f8e5965d"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13597_6649.png",
+                              "bytes":  161108,
+                              "sha256":  "03a30457bc3324acfad9ac32900d70cab111d6626cb5636df2d24f96ed4f3491"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13597_6650.png",
+                              "bytes":  185303,
+                              "sha256":  "9162b44c9c92c30296d0bf32ad061a4bb81bc67e96a88406739c966dc2353a71"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13597_6651.png",
+                              "bytes":  179601,
+                              "sha256":  "b4cc781923fea5401f23141de4c2cdd9491e4c2df7aab655ce912b3f84815b91"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13597_6652.png",
+                              "bytes":  173049,
+                              "sha256":  "d009696753ba3aea55574dd7b5a8893538f9fc2a9ee42d084d8d53f2eaf25589"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13597_6653.png",
+                              "bytes":  58119,
+                              "sha256":  "b256960a12a46b17a8ade7bc95b9d03151c10e5655a069e9b067d82112791ccf"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13598_6647.png",
+                              "bytes":  44266,
+                              "sha256":  "991c05a69f8b4e2335cd83bc216d80c623527748f28eb8114c1ca3837542adf4"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13598_6648.png",
+                              "bytes":  152480,
+                              "sha256":  "b7c612fee37a7b68af5632dcaf0ff7ab134b31a5551119d5b8374b68b138a5b9"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13598_6649.png",
+                              "bytes":  176486,
+                              "sha256":  "a2e6d9b11715dbec1a3a884b2f09b8c96262b71bc7e9e69bffc46aa011ce3df4"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13598_6650.png",
+                              "bytes":  166512,
+                              "sha256":  "118390a276fa5f406bf781d3f185d4c028580d0ddd1d6f3a0a2fb1e5cc6a9b32"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13598_6651.png",
+                              "bytes":  172119,
+                              "sha256":  "a1a853d71a134ac0334f7d32ed792b2402205bf8a3ec9630133e1243f17853eb"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13598_6652.png",
+                              "bytes":  151922,
+                              "sha256":  "f972da78c6e398b10a7f3dbaa98b519651026a90a8a0db84edd8198c1232f05f"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13598_6653.png",
+                              "bytes":  45930,
+                              "sha256":  "0fed3e0579217fe8d1c086fea736bb44cff43e82d2ae35359cc77eb985b54411"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13599_6647.png",
+                              "bytes":  47956,
+                              "sha256":  "372f96c11aa5565566f633da20dd9b99a607b03aed47c56302b7c23f680665ca"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13599_6648.png",
+                              "bytes":  140872,
+                              "sha256":  "a112b0b01c8f9612b9d18345782c92aec53ffc0c237def9a0239b2f2572c110c"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13599_6649.png",
+                              "bytes":  177602,
+                              "sha256":  "01213f86e2361b30b24051179fc4bbcbfe3e5162f82841fcf1846bbb54f12489"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13599_6650.png",
+                              "bytes":  164250,
+                              "sha256":  "0caa0d0b5bfd69d4e06a05c30f9ce3bc6edf3086c9fe6e288f7c28f1a6ff3d9c"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13599_6651.png",
+                              "bytes":  141194,
+                              "sha256":  "253d8ed570ed74146bd6ede859ca7a626ab617e282933311f76c853367bc2645"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13599_6652.png",
+                              "bytes":  132693,
+                              "sha256":  "7dd9476c327420ab865cf3a2ac347e231ea415ec43378d32fbf02a902d85329f"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13599_6653.png",
+                              "bytes":  32671,
+                              "sha256":  "62f4d31adbb20027a475b2d7b34ad4eaa2fedd7356d0347f6a68890862422e8a"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13600_6647.png",
+                              "bytes":  801,
+                              "sha256":  "c05b92f0c67df1b4c99552310a55764492d6e80d0c50f55239a25c28c8d3ef95"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13600_6648.png",
+                              "bytes":  801,
+                              "sha256":  "c05b92f0c67df1b4c99552310a55764492d6e80d0c50f55239a25c28c8d3ef95"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13600_6649.png",
+                              "bytes":  2884,
+                              "sha256":  "805806f87f3a21e6bd75ecd582df5261d09c9a3fb57603321b59c98e3e49e0dc"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13600_6650.png",
+                              "bytes":  12168,
+                              "sha256":  "05612ca6e8d337951c2cabd9ea03b65104d51a7b8a113da8df1482d431cdc0f6"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13600_6651.png",
+                              "bytes":  23820,
+                              "sha256":  "f4a1d7e955490ed81aef49751708e85bf389328a97cbc88fa30d6125ee241d8f"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13600_6652.png",
+                              "bytes":  33861,
+                              "sha256":  "e807f9ce9a033bf3d2c97bf9130eac99ca3bf4519e668ac0d11229c9fd856ddb"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/tiles1930/14_13600_6653.png",
+                              "bytes":  8690,
+                              "sha256":  "12e581efd3f5d789d3ce2cf9e25ff88d6c2627a2d3f63eb094a9409ba0c492a3"
+                          },
+                          {
+                              "path":  "29/.work/east_gate.png",
+                              "bytes":  496800,
+                              "sha256":  "c450d6fecb0702951320286ee33e86c8478d4df431992058f0099675d792bd24"
+                          },
+                          {
+                              "path":  "29/.work/north_gate.png",
+                              "bytes":  981967,
+                              "sha256":  "7bb5ecb5a7e30852853e490218b5a69eb6a19860e17215c090e30d51c42bccc8"
+                          },
+                          {
+                              "path":  "29/.work/pixel_detail.png",
+                              "bytes":  32498,
+                              "sha256":  "efb78bcb63d056e2fc9a9f83f6fd587212c61d19f01ab3f49f6fcd780d71ac84"
+                          },
+                          {
+                              "path":  "29/.work/preview.png",
+                              "bytes":  528475,
+                              "sha256":  "5ba0f377b54bbdc11b005146d46e2d78252ddac9fdc87177682700e660fb1997"
+                          },
+                          {
+                              "path":  "29/.work/trace_grid.jpg",
+                              "bytes":  1677542,
+                              "sha256":  "16a26cdd67a9b5026eb7d9810e61401759716c78456d0f5a4d39d040a3b33912"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/1930_inset.png",
+                              "bytes":  2127467,
+                              "sha256":  "155b363c10284f4e0cb100f8e0740cbbbdbaf16036e181f94f3ef7a024fa2e3f"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/1930_legend.png",
+                              "bytes":  798940,
+                              "sha256":  "238698e677957591aa91a6cef2a894010d214743e1f76816e1647d3cc11a42eb"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/1932_lake.png",
+                              "bytes":  904979,
+                              "sha256":  "3dd256f90dd5d972efbfe2e6159381c35b1835a5eb05158dbd3d6ebef3bcb948"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/1932_legend.png",
+                              "bytes":  564302,
+                              "sha256":  "4e5123490bb3bd1ce8d45441c632fe278c2644f84a70e8e5273921d7e3fc23a4"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/1932_north.png",
+                              "bytes":  2220924,
+                              "sha256":  "bcd7fb2746304241f4f6f1ab6579a27696b866fee52790cf8104097d700c4413"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/1932_pukou.png",
+                              "bytes":  698642,
+                              "sha256":  "7857f0dc3d42fc24d9bcc2fb3e7b7d4954a131eb982ef3f4eb606316405d3e2d"
+                          },
+                          {
+                              "path":  "29/.work/republic_review/north_trace_grid.png",
+                              "bytes":  1290859,
+                              "sha256":  "2a73e4b2981f9253508b073088c038fa55a62b11c9f8932932e82080f7b21b04"
+                          },
+                          {
+                              "path":  "29/.gitkeep",
+                              "bytes":  0,
+                              "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                          }
+                      ],
+    "file_count":  173,
+    "bytes":  28214531
+}

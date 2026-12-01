@@ -157,3 +157,17 @@ Run `node scripts/check_day14_gallery.cjs` for focused desktop/mobile layout, pr
 ## Day 15 - Philadelphia: A Gazetteer of Places
 
 Day 15 uses `15/outputs/day15_philadelphia_gazetteer.png`, copied byte for byte to `docs/assets/15/`. The existing borderless editorial row preserves its 2880 by 2115 proportions and opens the full PNG in a new tab. Its actual tools are Python, NumPy, Shapely, Matplotlib and SVG. No other daily source or media is changed. Run `node scripts/check_day15_gallery.cjs` for focused responsive layout, image-link and previous-entry checks.
+
+## Day 29 / Raster — Nanjing, Layer by Layer
+
+From Six Dynasties Jiankang to modern Nanjing, the animation reveals documented sites, city walls, and built-up areas for each period. The layers represent different kinds of evidence, rather than a complete, directly comparable growth series.
+
+By Ming Cao. `assets/29/nanjing_layer_by_layer.gif` is the approved single-map 1600 × 1600 timeline (61 frames, 17.8 seconds, looping). `assets/29/nanjing_layer_by_layer.png` is the matching modern hold frame, used as the static download, reduced-motion cover and load-error fallback. Source years: Six Dynasties 317–589; Ming c.1386 (wall geometry proxied from a later map); Republican map published 1927, revised 1932; modern classification 2020. The 1932–2020 timeline segment is explicitly enlarged. Full sources and evidence limits remain in `29/README.md` and `29/REPUBLIC_REVIEW.md`.
+
+## Day 30 / Pen & Paper — Oilfield Childhood
+
+A memory map of growing up in the Huabei Oilfield. Pumpjacks stood in wheat fields, beside family housing compounds, and near parks. Schools, hospitals, and industrial sites were all part of the landscape I knew as a child.
+
+By Ming Cao. `assets/30/oilfield_childhood.png` is a byte-identical copy of the owner-confirmed v5. The original artwork is unchanged; attribution is visible on the card. Facility placement is a schematic childhood memory composition. AI-assisted drawing process, reference links and retained edit inputs: `30/README.md`.
+
+For both days, run `node scripts/update_final_days.cjs` and `node scripts/check_final_days.cjs`. Other cards and styles are preserved. Local publication preparation only; commit and push remain with the owner.

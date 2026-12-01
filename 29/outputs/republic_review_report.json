@@ -1,0 +1,28 @@
+{
+  "original_patch_count": 8,
+  "added_patch_count": 9,
+  "landmarks": 6,
+  "prior_positive_cells": 3601,
+  "added_positive_cells": 186,
+  "revised_positive_cells": 3787,
+  "grid_unchanged": true,
+  "all_additions_documented_by_1932": true,
+  "post_1932_buildings_excluded": [
+    {
+      "feature": "New Capital station/terminal building",
+      "date": "completed 1935-03-28",
+      "source": "WHARF"
+    },
+    {
+      "feature": "Rebuilt terminal passenger service and Zhongshan naming",
+      "date": "1936",
+      "source": "WHARF"
+    },
+    {
+      "feature": "Present island names (Liang, Ying, Huan, Cui, Ling)",
+      "date": "1935",
+      "source": "PARK"
+    }
+  ],
+  "before_sha256": "2ac3fe22782bab83f252e8e03dc3a27e5a61ef2370b7254ac20bc7025f9680a1"
+}

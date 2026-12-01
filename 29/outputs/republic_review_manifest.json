@@ -1,0 +1,84 @@
+{
+  "records": [
+    {
+      "path": "data/republic_revision.json",
+      "sha256": "fcc25d9835c4c53c115e276831a51301b98086b01a15263226e4e025f226a447",
+      "bytes": 7497
+    },
+    {
+      "path": "data/republic_revision_utm50n.geojson",
+      "sha256": "17a21223b34b1efd726556a6a73424c109d86095eda6799c8b80a736e518aa9c",
+      "bytes": 26519
+    },
+    {
+      "path": "outputs/nanjing_republic_before.png",
+      "sha256": "2ac3fe22782bab83f252e8e03dc3a27e5a61ef2370b7254ac20bc7025f9680a1",
+      "bytes": 86771
+    },
+    {
+      "path": "data/sources/republic_review/1930_mosaic_grid.json",
+      "sha256": "d2689d83cc9730c070ffe56b2da3d858b5d1b51edd44532bcc9bdc3ba78c71d4",
+      "bytes": 65
+    },
+    {
+      "path": "data/sources/republic_review/bl_hsiakwan.html",
+      "sha256": "a18ae017bab7694b07293a5e5c5a9547303bc761e22156f2be6fe3dda44a9c93",
+      "bytes": 44459
+    },
+    {
+      "path": "data/sources/republic_review/modern_alignment_controls.json",
+      "sha256": "be751055d5774e3d5301a99d40c22e9c45889bcc1d682ab2a78220db56aba283",
+      "bytes": 39513
+    },
+    {
+      "path": "data/sources/republic_review/nanjing_1930_mosaic.jpg",
+      "sha256": "3843b55246ff0a33c08f3e4f4fde0328e4016592e2ae283f00e3560198a257b4",
+      "bytes": 1447974
+    },
+    {
+      "path": "data/sources/republic_review/osm_corridor_0.osm",
+      "sha256": "e7df362f8979bf174120d320d2411c73a93c59bf59da8d1f9cebb25c80e236e1",
+      "bytes": 792412
+    },
+    {
+      "path": "data/sources/republic_review/osm_corridor_1.osm",
+      "sha256": "c44b46866f707f42fecf26eaad9a302461a8765b481f0e382710811db793daef",
+      "bytes": 1004331
+    },
+    {
+      "path": "data/sources/republic_review/osm_corridor_2.osm",
+      "sha256": "9eb0d247d435361de75b986d78e221e935cf44b3d09d103170a6b9ee567f3cb8",
+      "bytes": 1798897
+    },
+    {
+      "path": "data/sources/republic_review/osm_corridor_3.osm",
+      "sha256": "04a5096326f2d25fcc2cefc98242ff2b2e26b20ae1380a2e10019d9a896a1777",
+      "bytes": 3723565
+    },
+    {
+      "path": "data/sources/republic_review/osm_corridor_4.osm",
+      "sha256": "29c90eead544a90549c986eca8884281c968ab12e233d64b7cf931d13e4e5893",
+      "bytes": 8358026
+    },
+    {
+      "path": "data/sources/republic_review/osm_corridor_5.osm",
+      "sha256": "78741443207195b0200cfdbfb43cd6289fce4fe1d4759ad6c410c64d1dcb20b7",
+      "bytes": 647135
+    },
+    {
+      "path": "data/sources/republic_review/retrieval.json",
+      "sha256": "fa2043715eb57c29992f0e6b19fa4829d6ae14e29a192d5ce22ef518e8090684",
+      "bytes": 1274
+    },
+    {
+      "path": "data/sources/republic_review/wharf_1936_research.html",
+      "sha256": "5f006153736360b66573694c92af1dcf874166057ea13a7229fbdab350a1cf3f",
+      "bytes": 33015
+    }
+  ],
+  "archival_caveats": [
+    "BL map catalogued ca1930; no readable digitised sheet, no cadastral parcels treated as buildings.",
+    "1930 city map inset used only for topology; not directly georeferenced.",
+    "Some official sites returned HTTP403 to direct downloads; web-readable source content was used; see retrieval.json."
+  ]
+}

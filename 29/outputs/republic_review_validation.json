@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "added_patches": 9,
+  "landmark_features": 6,
+  "known_years_at_or_before_1932": true,
+  "post_1932_buildings_excluded": true,
+  "labels_within_canvas": true,
+  "frame_extent_unchanged": true,
+  "point_lines_not_filled": true,
+  "added_cells": 186,
+  "comparison_same_extent": true,
+  "before_sha256": "2ac3fe22782bab83f252e8e03dc3a27e5a61ef2370b7254ac20bc7025f9680a1",
+  "revised_sha256": "6e9375de26157e6a4dbc79face77d7b52ca083046dc04cb8e2e90fc99cc44d70",
+  "comparison_sha256": "c4e031b9e6b1c3687a1bf42269ee3da3c3d430154a218c88c86f644ecf6eb54c"
+}

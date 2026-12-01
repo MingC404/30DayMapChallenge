@@ -129,6 +129,16 @@
       "day": "28",
       "interactive": null,
       "status": "local-assets-ready"
+    },
+    {
+      "day": "29",
+      "interactive": null,
+      "status": "local-assets-ready"
+    },
+    {
+      "day": "30",
+      "interactive": null,
+      "status": "local-assets-ready"
     }
   ],
   "managedAssets": [
@@ -201,7 +211,10 @@
     "assets/28/the_wanderer.gif",
     "assets/28/the_wanderer.png",
     "assets/27/among_the_giants.gif",
-    "assets/27/among_the_giants.png"
+    "assets/27/among_the_giants.png",
+    "assets/29/nanjing_layer_by_layer.gif",
+    "assets/29/nanjing_layer_by_layer.png",
+    "assets/30/oilfield_childhood.png"
   ],
   "restrictedSourcesExcluded": [
     "13"

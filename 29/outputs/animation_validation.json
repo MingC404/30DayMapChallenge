@@ -1,21 +1,25 @@
 {
   "status": "pass",
-  "decoded_frames": 57,
-  "total_duration_ms": 10800,
-  "full_opacity_hold_ms": [
-    2050,
-    2050,
-    2050,
-    2050
+  "decoded_frames": 61,
+  "duration_ms": 17800,
+  "holds_ms": [
+    3000,
+    3000,
+    3000,
+    3000
   ],
-  "transition_ms": 700,
-  "stationary_title_footer_scale": true,
+  "full_bleed": true,
+  "unchanged_source_geometry": true,
+  "actual_time_spacing": true,
+  "modern_zoom_explicit": true,
   "stationary_water": true,
-  "single_clear_period_label": true,
-  "loop_seam_pixel_identical": true,
-  "loop_contains_pure_common_base": true,
-  "inputs_unchanged": true,
-  "modern_preview_matches_quantized_hold": true,
-  "dates_verified": true,
-  "gif_bytes": 2014296
+  "period_text_clear": true,
+  "ming_wall_only": true,
+  "reveal_masks_monotonic": true,
+  "modern_cells_exactly_match_source": true,
+  "overlap_retained": true,
+  "direct_loop_reset": true,
+  "historical_extra_slices_added": false,
+  "modern_extra_years_added": false,
+  "gif_bytes": 2440783
 }

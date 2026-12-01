@@ -1,0 +1,13 @@
+{
+  "added_slices": [],
+  "retained": [
+    "317\u2013589",
+    "c.1386",
+    "1932 revision",
+    "2020"
+  ],
+  "southern_tang": "Cached article discusses Yang-Wu/Southern Tang waterways, but no independent, dated and positioned Southern Tang geometry is retained.",
+  "late_qing": "Cached catalogue/WMTS lists 1898, 1903 and 1910 maps; none of their map pixels or traced geometry is retained. Catalogue bounds alone are not historical evidence geometry.",
+  "modern": "Only glad_2020_native.tif is retained: one band, 2020 source URL. Other GLAD years are mentioned in metadata, not present as raster data.",
+  "comparison": "1932 selected block envelopes and 2020 classified pixels are not a complete comparable time series. Their intersection is a display seed only; newly revealed 2020 cells are not dated additions."
+}

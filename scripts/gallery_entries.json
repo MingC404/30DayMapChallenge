@@ -476,8 +476,17 @@
     "subtitle": "An Atlas of NJ Transit Disruptions",
     "credits": "Question by Chiun Heng Chou · Mapping by Ming Cao",
     "description": "An animated atlas of NJ Transit service disruptions, exploring how different reported causes affect the regional rail network. Based on 234 update-adjusted service notices from November 9–15, 2026, the map highlights affected rail services across seven disruption categories.",
-    "tools": ["Python", "Matplotlib", "Shapely", "PyProj", "Pillow"],
-    "evidence": ["16/README.md", "16/publication_review.md"],
+    "tools": [
+      "Python",
+      "Matplotlib",
+      "Shapely",
+      "PyProj",
+      "Pillow"
+    ],
+    "evidence": [
+      "16/README.md",
+      "16/publication_review.md"
+    ],
     "publication": {
       "status": "owner-authorized",
       "reason": "Owner explicitly requested publication of the existing NJ TRANSIT GIS version after the failed OSM replacement was disclosed. This is not a claim of source-license clearance."
@@ -861,5 +870,68 @@
         "url": "https://www.openstreetmap.org/copyright"
       }
     ]
+  },
+  {
+    "day": "29",
+    "theme": "Raster",
+    "title": "Nanjing, Layer by Layer",
+    "author": "Ming Cao",
+    "credits": "By Ming Cao",
+    "description": "From Six Dynasties Jiankang to modern Nanjing, the animation reveals documented sites, city walls, and built-up areas for each period. The layers represent different kinds of evidence, rather than a complete, directly comparable growth series.",
+    "tools": [
+      "Python",
+      "NumPy",
+      "Rasterio",
+      "Pillow"
+    ],
+    "evidence": [
+      "29/README.md",
+      "29/REPUBLIC_REVIEW.md",
+      "29/outputs/animation_validation.json",
+      "29/outputs/source_manifest.json",
+      "29/outputs/republic_review_manifest.json"
+    ],
+    "media": [
+      {
+        "source": "29/outputs/nanjing_layer_by_layer.gif",
+        "path": "assets/29/nanjing_layer_by_layer.gif",
+        "label": "View animation",
+        "alt": "Nanjing timeline from Six Dynasties sites and inferred axis to Ming walls, selected Republican-era blocks and landmarks, and 2020 classified built-up pixels.",
+        "staticFallback": "assets/29/nanjing_layer_by_layer.png"
+      }
+    ],
+    "downloads": [
+      {
+        "source": "29/outputs/nanjing_layer_by_layer_modern.png",
+        "path": "assets/29/nanjing_layer_by_layer.png",
+        "label": "Static PNG",
+        "alt": "Modern 2020 frame of Nanjing, Layer by Layer, with timeline, evidence notes and Ming wall reference."
+      }
+    ]
+  },
+  {
+    "day": "30",
+    "theme": "Pen & Paper",
+    "title": "Oilfield Childhood",
+    "author": "Ming Cao",
+    "credits": "By Ming Cao",
+    "description": "A memory map of growing up in the Huabei Oilfield. Pumpjacks stood in wheat fields, beside family housing compounds, and near parks. Schools, hospitals, and industrial sites were all part of the landscape I knew as a child.",
+    "tools": [
+      "AI-assisted drawing",
+      "Pen & paper study"
+    ],
+    "evidence": [
+      "30/README.md",
+      "30/d30-v5-imagegen-prompt.txt"
+    ],
+    "media": [
+      {
+        "source": "30/d30-oilfield-plan-sketch-v5.png",
+        "path": "assets/30/oilfield_childhood.png",
+        "label": "Full-size PNG",
+        "alt": "Black-and-white overhead memory map of Huabei Oilfield, with family housing, school, hospital, wheat fields, park, drilling site, refinery and three pumpjacks."
+      }
+    ],
+    "downloads": []
   }
 ]

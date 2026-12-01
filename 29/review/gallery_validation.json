@@ -1,0 +1,97 @@
+{
+  "viewports": [
+    {
+      "day": "29",
+      "viewport_width": 1440,
+      "natural": [
+        1600,
+        1600
+      ],
+      "width": 862.25,
+      "height": 862.25,
+      "no_overflow": true
+    },
+    {
+      "day": "29",
+      "viewport_width": 390,
+      "natural": [
+        1600,
+        1600
+      ],
+      "width": 350,
+      "height": 350,
+      "no_overflow": true
+    },
+    {
+      "day": "29",
+      "viewport_width": 320,
+      "natural": [
+        1600,
+        1600
+      ],
+      "width": 292,
+      "height": 292,
+      "no_overflow": true
+    },
+    {
+      "day": "30",
+      "viewport_width": 1440,
+      "natural": [
+        1254,
+        1254
+      ],
+      "width": 862.25,
+      "height": 862.25,
+      "no_overflow": true
+    },
+    {
+      "day": "30",
+      "viewport_width": 390,
+      "natural": [
+        1254,
+        1254
+      ],
+      "width": 350,
+      "height": 350,
+      "no_overflow": true
+    },
+    {
+      "day": "30",
+      "viewport_width": 320,
+      "natural": [
+        1254,
+        1254
+      ],
+      "width": 292,
+      "height": 292,
+      "no_overflow": true
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/29/nanjing_layer_by_layer.gif",
+      "sha256": "9142aaf573a31fa1a294115922f44047abf0708edd78e100e5d42645501f120c",
+      "http_status": 200,
+      "byte_identical": true
+    },
+    {
+      "path": "assets/29/nanjing_layer_by_layer.png",
+      "sha256": "0385002cc7fb45321677389cac880e5d9cdadd7df58a521eb1f66c2aa90a8171",
+      "http_status": 200,
+      "byte_identical": true
+    },
+    {
+      "path": "assets/30/oilfield_childhood.png",
+      "sha256": "3a356b9d9f0f5eeec5ba2105e0dc60a954158989c4aaa8b35032f3ac50b573a4",
+      "http_status": 200,
+      "byte_identical": true
+    }
+  ],
+  "errors": [],
+  "status": "Local preparation only; no commit, push or deployment.",
+  "gif_distinct_states": 8,
+  "reduced_motion_static_cover": true,
+  "load_error_static_fallback": true,
+  "other_cards_styles_entries_assets_unchanged": true,
+  "passed": true
+}

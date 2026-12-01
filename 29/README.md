@@ -1,10 +1,18 @@
 # Day 29 / Raster — Nanjing, Layer by Layer
 
-当前交付：[单幅循环 GIF](outputs/nanjing_layer_by_layer.gif) · [同版式现代帧 PNG](outputs/nanjing_layer_by_layer_modern.png)，均为 **1600 × 2020 px**，署名 Ming Cao。地图占画幅宽度的 90%，没有四联图框。保留[原四联静态首稿](outputs/nanjing_layer_by_layer_draft.png)供对照。标题沿用 Georgia Regular 2.8% 画幅宽，DAY / THEME 为 Segoe UI Semibold 1.1%、0.08em 字距，副标题 Segoe UI 1.2%。未改 gallery，未 commit 或 push。
+民国帧已完成本轮来源复核：[修订静态帧](outputs/nanjing_layer_by_layer_republic.png) · [旧／新对照](outputs/nanjing_republic_comparison.png) · [逐处来源、年代与限制](REPUBLIC_REVIEW.md)。补入下关／浦口 9 个可辨片段和 6 组地标点线；1935/1936 年后建码头设施未回填到 1932。图例为 “Documented built-up areas and landmarks”，并保留 “Selected built-up patches” 口径。修订栅格先运行 `python 29/revise_republic.py`，再运行下列动画脚本；核验用 `python 29/verify_republic.py`。
 
-循环顺序为六朝建康 → 明代南京 → 民国南京 → 现代南京。每期设置 2000 ms 停留，相邻期有 700 ms 交叉淡化（14 步 × 50 ms）；含过渡终点的全不透明画面实测各为约 2050 ms。全循环 **10.8 秒**，GIF 编码合并相同相邻帧后为 57 帧，约 2 MB。现代画面最后用 350 ms 淡至共同底图，再用 350 ms 淡入六朝；循环首尾画面逐像素相同。
+当前交付：[铺满画布的循环 GIF](outputs/nanjing_layer_by_layer.gif) · [现代帧 PNG](outputs/nanjing_layer_by_layer_modern.png)，均为 **1600 × 1600 px**，署名 Ming Cao。地图范围覆盖整幅画布，没有外框或外围留白；标题、时期、图例、比例尺、时间轴及署名直接叠在地图上。保留[原四联静态首稿](outputs/nanjing_layer_by_layer_draft.png)供来源对照。已加入本地 gallery；未 commit、push 或部署。
 
-动画只读取首稿保留的四张同网格 GeoTIFF 和 `evidence_utm50n.geojson`，没有重新下载数据、配准或重投影。各期图层位置和几何固定，只混合透明度。共同水系始终在上层保持可见；标题、定位地标、指北针、比例尺和署名固定。时期、年代、证据类型及说明在过渡中点直接切换，在地图淡化之后单独绘制，不叠加两套文字。现代帧保留细明城垣线与最近邻像元纹理。
+循环顺序为六朝建康 → 明代南京 → 民国南京 → 现代南京。每期完整停留 **3 秒**；逐批显现分别用 1.0、1.4、1.4、2.0 秒，全循环 **17.8 秒**。不交叉淡化、不变形；现代帧停稳后直接重置到开头。
+
+动画读取首稿的同网格 GeoTIFF、`evidence_utm50n.geojson` 及本轮新增的 `republic_revision_utm50n.geojson`。本轮另核对 1930 城市图和历史文献，补充民国街块与点线；没有更改原有网格或重新配准首稿。六朝揭示近似遗址点和推定轴线；**明代只画京城城垣线，不填充墙内**；民国分别揭示有据的街区包络；现代保留细明城垣参考线和建成区像元质感。水系位置、地理范围、像元网格和比例全程固定。时期与证据标注一次更新，不叠加双影。
+
+现代显现只访问 2020 建成区分类中实际存在的像元。与民国正证据重合的像元在该期起始时保留，并作为已知区域的显示起点；随后按目标掩膜内部的八邻接加权距离逐批显示（禁止对角穿过空白），逐批亮起的像元始终在原位。346 个不连通分量分别处理；没有历史显示起点的分量，从自身代表像元出现，绝不跨空白造连接。**民国选取包络与现代分类不是完整可比时序**，重合只是显示起点，不据此判定哪些像元“新增于 1932–2020”。没有额外现代年份，不能推算逐年建成。图上简注：`Pixel reveal is schematic; dates refer to the source evidence, not annual expansion.`
+
+时间轴第一段按 **317–1932** 年线性比例排列，六朝画出 **317–589** 的区间，播放头停在区间中点（不将中点另标为数据年份）；明代为 **c.1386**，民国为 **1932 修订**。右侧以明确的 `//` 断轴及 `1932–2020 · enlarged ×4.9` 标记局部放大，重复 1932 作为连接端点，现代节点为 **2020**。播放头在各段按真实时间间距移动，跨过断轴时跳过无刻度空隙，完整停留时停在相应节点。
+
+已检查可否补期：缓存目录列有 1898、1903、1910 地图，但没有相应地图像素或描绘几何；南唐只见研究文字中的水系讨论，没有可单独定位的、年代明确的独立图层；现代只保留一张 2020 单波段栅格，下载目录提到其他年份不等于本地已有其数据。因此保留四期。检查结论另存 `outputs/slice_review.json`。
 
 离线生成与核验动画：
 
@@ -13,7 +21,7 @@ python 29/animate.py
 python 29/verify_animation.py
 ```
 
-生成器会自动核验实际解码后的 GIF：检查输入哈希、四期完整停留、10.8 秒总时长、水系及固定版式不动、单一清晰时期标注、共同底图回环及首尾连续，并核对现代 PNG 与 GIF 现代停留帧一致。报告为 `outputs/animation_report.json`、`outputs/animation_validation.json`；临时检查图只存 `.work/animation/`，核验不依赖这些临时图。
+生成器自动核验实际解码后的 GIF：输入哈希未变、17.8 秒总时长、各期至少 3 秒完整停留、逐批掩膜单调且不越出原始分类、保留重合像元、明代没有面填充、真实时间间距与明确放大段、固定水系和清晰文字、现代帧停稳后直接回开头，并核对 PNG 与 GIF 现代停留帧一致。报告为 `outputs/animation_report.json`、`outputs/animation_validation.json`，显现顺序为 `outputs/reveal_order.npz`；临时检查图在 `.work/animation/`，核验不依赖临时图。
 
 这张图提供的阅读线索是：大行宫考古地点定位六朝核心；明代京城将更大范围纳入城垣；民国图可辨认城南密集街区及下关、浦口的沿江片段；2020 建成区越过城垣，向河西、江宁、城东及长江对岸延伸。这是有证据约束的空间对照，不是四张完整建成区图，也不追踪单一“市中心”的连续迁移。
 
@@ -22,8 +30,8 @@ python 29/verify_animation.py
 | 面板／历史阶段 | 代表资料、资料年代及链接 | 本稿实际画什么／不能支持什么 |
 | --- | --- | --- |
 | 六朝建康：以东晋—南朝 317–589 年为切片 | 张学锋《六朝建康城的研究、发掘与复原》，2009 年《蒋赞初先生八秩华诞颂寿纪念论文集》276–292 页；前身为 2006 年论文。[作者研究全文及图10的 2025 年转载](https://www.thepaper.cn/newsDetail_forward_31120700)，[南京大学作者书目核对](https://ias.nju.edu.cn/9d/d2/c13139a630226/page.htm) | 采用文章中 L、M 两发掘地点的现代地址近似点；以镇淮桥北侧推定朱雀航附近为起点，画北偏东约 25° 的**推定轴线**。论文复原图有明确出处，但作者承认边界仍是初步推测；本稿**不描绘封闭都城范围，也不填充六朝建成区**。点位不是实测探方，道路也不是连续出土的 5.1 km 线。 |
-| 明代南京：约 1386 年京城格局 | 袁俊卿《明朝京城垣》，[故宫博物院公开 PDF](https://img.dpm.org.cn/Uploads/pdf/2203/T00044_00.pdf)，正文及英文摘要记京城修筑为 1366–1386 年。四重体系另参[南京市文旅局城墙专题](https://wlj.nanjing.gov.cn/ztzl/mcq/njmcq/) | 明确只采用**京城／应天府城**，不采用宫城、皇城或外郭。现阶段几何来自下列 1932 历史图上可辨认的城墙线路，是较晚地图对明代线路的近似代理。虚线及淡色栅格表达**约略城垣包围范围**；内部包含空地、宫苑等，不能解释成建成区。明故宫只标定位点，不复原宫城边界。 |
-| 民国南京：1932 修订版 | 英国 War Office《NANKING》1:25,000，中研院图层 `Nanking_25K_1932`。[地图入口](https://gis.sinica.edu.tw/showwmts/index.php?l=Nanking_25K_1932&s=nanjing)，[图层目录](https://gis.sinica.edu.tw/nanjing/) | 原图图廓写 **1927 年出版、1932 年 2 月小修**，不能说成 1932 年全面实测。可辨房屋、街区排线、田地、城墙和河港；人工圈出 8 片有明确房屋／街区符号的**选取街区包络**并栅格化。包括城南、下关和浦口；不把道路网、行政范围或规划线当作已建成城区。没有提取全城所有零散房屋，留白是“未描绘／证据不足”，不是“确认未建成”。 |
+| 明代南京：约 1386 年京城格局 | 袁俊卿《明朝京城垣》，[故宫博物院公开 PDF](https://img.dpm.org.cn/Uploads/pdf/2203/T00044_00.pdf)，正文及英文摘要记京城修筑为 1366–1386 年。四重体系另参[南京市文旅局城墙专题](https://wlj.nanjing.gov.cn/ztzl/mcq/njmcq/) | 明确只采用**京城／应天府城**，不采用宫城、皇城或外郭。几何来自下列 1932 历史图可辨认的城墙线路，是较晚地图对明代线路的近似代理。当前动画逐批揭示**城垣线**；首稿保留的城垣包围栅格不用于填充动画。墙内不能解释为全部建成。 |
+| 民国南京：1932 修订版 | 英国 War Office《NANKING》1:25,000，中研院图层 `Nanking_25K_1932`。[地图入口](https://gis.sinica.edu.tw/showwmts/index.php?l=Nanking_25K_1932&s=nanjing)，[图层目录](https://gis.sinica.edu.tw/nanjing/) | 原图图廓写 **1927 年出版、1932 年 2 月小修**，不能说成 1932 年全面实测。首稿选取 8 片街区包络；本轮核对补入下关、浦口 9 片可辨片段，并以独立点线表示地标。仍未提取全城所有零散房屋；道路、园林和码头定位点不自动填成建成区。逐处来源及年代见 REPUBLIC_REVIEW.md。 |
 | 现代南京：实际数据年 **2020** | [UMD GLAD 官方产品](https://www.glad.geog.umd.edu/dataset/GLCLUC2020)，Potapov 等（2022），[DOI](https://doi.org/10.3389/frsen.2022.856903)；采用 [GLCLU v2 年度图下载页](https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/v2/download.html)，源瓦片 [2020/40N_110E.tif](https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/v2/2020/40N_110E.tif) | 年度图类别 **250 = built-up**。源像元 0.00025°，名义约 30 m；人工地表进入像元即可被识别，不要求人工地表占像元大多数。本稿最近邻投到 60 m 显示网格，保留块状纹理，不平滑、不向量化。不是 2026 年现状。v2 更新过建成区；不混用另一个 built-up change 产品或 GEE 的类别编码。 |
 
 本地仓库没有找到另含 GLAD 链接的 Notes；因此先核查官方 GLAD 产品和类别表，再选定 v2 2020 年度图。官方页也提供单独的 2000–2020 built-up change 产品；本稿没有使用那个产品的 1／2 编码。
@@ -53,3 +61,10 @@ python 29/verify.py
 仍缺的证据：六朝城墙、宫城边界可统一定位的考古坐标／研究矢量；明代同期、可靠配准的完整京城线路；民国全域逐块建筑符号分类及边界审查。上述不足在图中以点、虚线或留白保留，不以插值补足。没有跨口径面积增长率。
 
 GLAD：CC BY 4.0，按上述 Potapov 等（2022）引用，处理包括窗口裁切、分类及重投影。历史地图：中研院托管的 War Office 老图，仅作为研究与手工重绘依据，本稿不嵌入原图。现代定位数据 © OpenStreetMap contributors，ODbL；研究转载与故宫 PDF 保留供来源核查，不作为背景画面。
+
+
+## Gallery description
+
+From Six Dynasties Jiankang to modern Nanjing, the animation reveals documented sites, city walls, and built-up areas for each period. The layers represent different kinds of evidence, rather than a complete, directly comparable growth series.
+
+GIF 为作品展示；对应现代帧 PNG 用作静态下载、减少动态效果时的封面与加载失败回退。图库使用原文件的逐字节副本。运行 `node scripts/update_final_days.cjs` 更新 D29、D30，运行 `node scripts/check_final_days.cjs` 核对本地展示。年代、来源、证据口径及复现步骤见上文与 `REPUBLIC_REVIEW.md`。

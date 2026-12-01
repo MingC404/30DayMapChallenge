@@ -39,7 +39,10 @@ const articles=entries.map(e=>{
   else {const b=publish(m,e);[w,h]=dimensions(b);src=publicURL(m.path);href=interactive||src;managed.push(m.path);}
   const action=interactive?'Open interactive map':m.path.endsWith('.gif')?'Open full-size animation':'Open full-size map';
   const figureStyle=m.displayScale?` style="width:${Math.min(1,Math.max(.1,Number(m.displayScale)))*100}%;max-width:calc(100svh - 64px);margin-inline:auto"`:"";
-  return `<figure${figureStyle}><a class="cover-link" href="${esc(href)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(e.title+' — '+m.label+' — '+action+' (new tab)')}"><img src="${esc(src)}" alt="${esc(alt)}" width="${w}" height="${h}"${e.day==='01'?'':' loading="lazy"'}></a>${e.media.length>1?`<figcaption>${esc(m.label)}</figcaption>`:''}</figure>`;
+  const fallback=m.staticFallback?publicURL(m.staticFallback):null;
+  let image=`<img src="${esc(src)}" alt="${esc(alt)}" width="${w}" height="${h}"${e.day==='01'?'':' loading="lazy"'}${fallback?` data-static-fallback="${esc(fallback)}" onerror="this.onerror=null;this.src=this.dataset.staticFallback"`:''}>`;
+  if(fallback)image=`<picture><source media="(prefers-reduced-motion: reduce)" srcset="${esc(fallback)}">${image}</picture>`;
+  return `<figure${figureStyle}><a class="cover-link" href="${esc(href)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(e.title+' — '+m.label+' — '+action+' (new tab)')}">${image}</a>${e.media.length>1?`<figcaption>${esc(m.label)}</figcaption>`:''}</figure>`;
  }).join('');
  const downloads=blocked?'':(e.downloads||[]).map(m=>`<a href="${esc(publicURL(m.path))}" target="_blank" rel="noopener noreferrer">${esc(m.label)}</a>`).join('');
  const collageCredits=e.collageSources?.length?`<p class="tools collage-credits"><span class="collage-sources">${e.collageSources.map(w=>`<a href="${esc(w.url)}" title="${esc(w.artist||'')}" target="_blank" rel="noopener noreferrer" style="white-space:nowrap">《${esc(w.title)}》</a>`).join('、')}</span><br><span class="collage-process">${esc(e.collageProcess||'')}</span></p>`:'';

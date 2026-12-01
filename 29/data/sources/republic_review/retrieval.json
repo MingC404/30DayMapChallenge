@@ -1,0 +1,28 @@
+[
+  {
+    "file": "data\\sources\\republic_review\\bl_hsiakwan.html",
+    "url": "https://searcharchives.bl.uk/catalog/040-003310973",
+    "sha256": "a18ae017bab7694b07293a5e5c5a9547303bc761e22156f2be6fe3dda44a9c93"
+  },
+  {
+    "url": "https://dfz.nanjing.gov.cn/gzdt/202508/t20250807_5623498.html",
+    "error": "403 Client Error: Forbidden for url: https://dfz.nanjing.gov.cn/gzdt/202508/t20250807_5623498.html"
+  },
+  {
+    "url": "https://dfz.nanjing.gov.cn/gzdt/202603/t20260303_5799227.html",
+    "error": "403 Client Error: Forbidden for url: https://dfz.nanjing.gov.cn/gzdt/202603/t20260303_5799227.html"
+  },
+  {
+    "url": "https://historyzh.sysu.edu.cn/article/387",
+    "error": "403 Client Error: Forbidden for url: https://historyzh.sysu.edu.cn/article/387"
+  },
+  {
+    "url": "https://dfz.nanjing.gov.cn/ztzl/njzj/szcs/201003/P020210517531284843988.pdf",
+    "error": "403 Client Error: Forbidden for url: https://dfz.nanjing.gov.cn/ztzl/njzj/szcs/201003/P020210517531284843988.pdf"
+  },
+  {
+    "file": "data\\sources\\republic_review\\wharf_1936_research.html",
+    "url": "https://jsnews.jschina.com.cn/kjwt/201801/t20180111_1336085.shtml",
+    "sha256": "5f006153736360b66573694c92af1dcf874166057ea13a7229fbdab350a1cf3f"
+  }
+]

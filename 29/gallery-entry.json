@@ -1,0 +1,38 @@
+{
+  "day": "29",
+  "theme": "Raster",
+  "title": "Nanjing, Layer by Layer",
+  "author": "Ming Cao",
+  "credits": "By Ming Cao",
+  "description": "From Six Dynasties Jiankang to modern Nanjing, the animation reveals documented sites, city walls, and built-up areas for each period. The layers represent different kinds of evidence, rather than a complete, directly comparable growth series.",
+  "tools": [
+    "Python",
+    "NumPy",
+    "Rasterio",
+    "Pillow"
+  ],
+  "evidence": [
+    "29/README.md",
+    "29/REPUBLIC_REVIEW.md",
+    "29/outputs/animation_validation.json",
+    "29/outputs/source_manifest.json",
+    "29/outputs/republic_review_manifest.json"
+  ],
+  "media": [
+    {
+      "source": "29/outputs/nanjing_layer_by_layer.gif",
+      "path": "assets/29/nanjing_layer_by_layer.gif",
+      "label": "View animation",
+      "alt": "Nanjing timeline from Six Dynasties sites and inferred axis to Ming walls, selected Republican-era blocks and landmarks, and 2020 classified built-up pixels.",
+      "staticFallback": "assets/29/nanjing_layer_by_layer.png"
+    }
+  ],
+  "downloads": [
+    {
+      "source": "29/outputs/nanjing_layer_by_layer_modern.png",
+      "path": "assets/29/nanjing_layer_by_layer.png",
+      "label": "Static PNG",
+      "alt": "Modern 2020 frame of Nanjing, Layer by Layer, with timeline, evidence notes and Ming wall reference."
+    }
+  ]
+}

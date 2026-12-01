@@ -1,0 +1,17 @@
+{
+    "reference_audit":  "Checked current scripts, README files and gallery registry. Animation checks read outputs/*.npz, not temporary frames. Downloaded tiles are reconstructible caches; original source mosaics and metadata remain. D30 v3/v4 are edit inputs and retained. D29 comparison/before images are referenced and retained.",
+    "removed_files":  [
+                          {
+                              "path":  "30/d30-oilfield-memory-sketch-v2.png",
+                              "bytes":  2430006,
+                              "sha256":  "44e7a41d7fe4fd2cb15398b0fbaf3585541005c4a6eae3368cd3d02d3482fa3d"
+                          },
+                          {
+                              "path":  "30/.gitkeep",
+                              "bytes":  0,
+                              "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                          }
+                      ],
+    "file_count":  2,
+    "bytes":  2430006
+}
