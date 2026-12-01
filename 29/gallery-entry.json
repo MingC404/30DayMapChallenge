@@ -24,7 +24,9 @@
       "path": "assets/29/nanjing_layer_by_layer.gif",
       "label": "View animation",
       "alt": "Nanjing timeline from Six Dynasties sites and inferred axis to Ming walls, selected Republican-era blocks and landmarks, and 2020 classified built-up pixels.",
-      "staticFallback": "assets/29/nanjing_layer_by_layer.png"
+      "staticFallback": "assets/29/nanjing_layer_by_layer.png",
+      "displayScale": 0.7,
+      "fitViewport": false
     }
   ],
   "downloads": [

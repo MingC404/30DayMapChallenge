@@ -5,7 +5,7 @@ const {createServer}=require('./serve_gallery.cjs');
 const root=path.resolve(__dirname,'..'),out=path.join(root,'.work/final-days');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8').replace(/^\uFEFF/,'');
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
-const strip=s=>s.replace(/<article id="day-(?:29|30)"(?=\s|>)[\s\S]*?<\/article>\r?\n?/g,'');
+const strip=s=>s.replace(/<article id="day-(?:29|30)"(?=\s|>)[\s\S]*?<\/article>\r?\n?/g,'').replace(/\/\* VISUAL_INDEX_START \*\/[\s\S]*?\/\* VISUAL_INDEX_END \*\/\r?\n?/g,'').replace(/<!-- VISUAL_INDEX_START -->[\s\S]*?<!-- VISUAL_INDEX_END -->\r?\n?/g,'');
 (async()=>{
  fs.mkdirSync(out,{recursive:true});const server=createServer(false);await new Promise(r=>server.listen(0,'127.0.0.1',r));let browser;
  const report={viewports:[],assets:[],errors:[],status:'Local preparation only; no commit, push or deployment.'};
@@ -29,13 +29,16 @@ const strip=s=>s.replace(/<article id="day-(?:29|30)"(?=\s|>)[\s\S]*?<\/article>
     const response=await page.request.get(base+m.path);assert.equal(response.status(),200);assert((await response.body()).equals(source));
     report.assets.push({path:m.path,sha256:hash(source),http_status:200,byte_identical:true});
    }
-   for(const width of [1440,390,320]){
+   for(const width of [1440,1366,390,320]){
     await page.setViewportSize({width,height:1100});const img=card.locator('img');await img.scrollIntoViewIfNeeded();await img.evaluate(e=>e.decode());
     assert(await img.evaluate(e=>e.complete && e.naturalWidth>0));assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     const size=await img.evaluate(e=>({natural:[e.naturalWidth,e.naturalHeight],width:e.getBoundingClientRect().width,height:e.getBoundingClientRect().height}));
     assert(Math.abs(size.width/size.height-size.natural[0]/size.natural[1])<.001);
+    const layout=await img.evaluate(e=>{const a=e.getBoundingClientRect(),b=e.closest('.media-grid').getBoundingClientRect();return {mediaWidth:b.width,ratio:a.width/b.width,centerOffset:(a.x+a.width/2)-(b.x+b.width/2)}});
+    assert(Math.abs(layout.ratio-.7)<.001,'Media width must equal 70% of its original media column');
+    assert(Math.abs(layout.centerOffset)<1,'Media must stay centered');
     if(width===1440||width===390)await card.screenshot({path:path.join(out,`day-${day}-${width}.png`),animations:'allow'});
-    report.viewports.push({day,viewport_width:width,...size,no_overflow:true});
+    report.viewports.push({day,viewport_width:width,...size,...layout,no_overflow:true});
    }
    const popup=page.waitForEvent('popup');await card.locator('.cover-link').click();const tab=await popup;await tab.waitForLoadState();await tab.locator('img').evaluate(e=>e.decode());assert(tab.url().endsWith(spec.media[0].path));await tab.close();
   }
@@ -52,7 +55,7 @@ const strip=s=>s.replace(/<article id="day-(?:29|30)"(?=\s|>)[\s\S]*?<\/article>
   assert.deepEqual(entries.filter(e=>!['29','30'].includes(e.day)),JSON.parse(baseline['scripts/gallery_entries.json']).filter(e=>!['29','30'].includes(e.day)));
   const manifest=JSON.parse(read('docs/gallery-manifest.json')),old=JSON.parse(baseline['docs/gallery-manifest.json']);
   assert.deepEqual(manifest.entries.filter(e=>!['29','30'].includes(e.day)),old.entries.filter(e=>!['29','30'].includes(e.day)));
-  assert.deepEqual(manifest.managedAssets.filter(p=>!/^assets\/(29|30)\//.test(p)),old.managedAssets.filter(p=>!/^assets\/(29|30)\//.test(p)));
+  assert.deepEqual(manifest.managedAssets.filter(p=>!/^assets\/(29|30|thumbnails)\//.test(p)),old.managedAssets.filter(p=>!/^assets\/(29|30|thumbnails)\//.test(p)));
   assert.deepEqual(report.errors,[]);report.other_cards_styles_entries_assets_unchanged=true;report.passed=true;
   for(const day of ['29','30']){const dir=path.join(root,day,'review');fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'gallery_validation.json'),JSON.stringify(report,null,2)+'\n')}
   console.log(JSON.stringify(report,null,2));

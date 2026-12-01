@@ -1,0 +1,408 @@
+{
+  "output": "outputs/linkedin/30daymapchallenge_2026_ming_cao_square.png",
+  "size": [
+    1080,
+    1080
+  ],
+  "bytes": 1255211,
+  "grid": [
+    5,
+    5
+  ],
+  "title_cell": [
+    1,
+    1
+  ],
+  "cell_pixels": 212,
+  "gutter_pixels": 3,
+  "selected_days": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "08",
+    "09",
+    "11",
+    "12",
+    "14",
+    "15",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30"
+  ],
+  "source_crops_and_frames_unchanged": true,
+  "source_artwork_unchanged": true,
+  "artwork": [
+    {
+      "day": "01",
+      "source": "docs/nyc-changing-stations/preview.png",
+      "source_sha256": "49976b21b9d93d254c4d9756c9c26d6f98614257fa454d395a8c2b8ce504508c",
+      "frame": null,
+      "crop_box": [
+        80,
+        130,
+        800,
+        850
+      ],
+      "adjustment": "none",
+      "row": 1,
+      "column": 2
+    },
+    {
+      "day": "02",
+      "source": "docs/assets/02/waterfront_walks.png",
+      "source_sha256": "865848524b1562b0a6e8eb9317a1b757250f48521e9c524ffa5a573fa03d3104",
+      "frame": null,
+      "crop_box": [
+        1010,
+        220,
+        1990,
+        1200
+      ],
+      "adjustment": "none",
+      "row": 1,
+      "column": 3
+    },
+    {
+      "day": "03",
+      "source": "docs/assets/03/inside_the_park_jc.gif",
+      "source_sha256": "0328fa00f0279efbf73e335959a494a85b41f1d076493053030aea74c58298b3",
+      "frame": 15,
+      "crop_box": [
+        870,
+        140,
+        1160,
+        430
+      ],
+      "adjustment": "none",
+      "row": 1,
+      "column": 4
+    },
+    {
+      "day": "04",
+      "source": "docs/assets/04/clusters_of_play.gif",
+      "source_sha256": "c76c6f4377ca391ae75008e00d70372a4c53700c96cedafe9dc5eaf03fe99625",
+      "frame": 139,
+      "crop_box": [
+        170,
+        220,
+        970,
+        1020
+      ],
+      "adjustment": "gentle shadow lift; deep blue retained",
+      "row": 1,
+      "column": 5
+    },
+    {
+      "day": "05",
+      "source": "docs/assets/05/seeing_new_york_final.gif",
+      "source_sha256": "51d02ae1223fe6ffba9dc6b59848472b8de5022cd41306ab8d9fac2e9ddde1e8",
+      "frame": 360,
+      "crop_box": [
+        950,
+        300,
+        1490,
+        840
+      ],
+      "adjustment": "none",
+      "row": 2,
+      "column": 1
+    },
+    {
+      "day": "06",
+      "source": "docs/assets/06/a_changing_harbor_edge.gif",
+      "source_sha256": "56126042537b84eab8e8fc6e109a356f6d8e761730d2573fb1fa565db545536c",
+      "frame": 12,
+      "crop_box": [
+        460,
+        85,
+        1110,
+        735
+      ],
+      "adjustment": "none",
+      "row": 2,
+      "column": 2
+    },
+    {
+      "day": "08",
+      "source": "docs/assets/08/a_city_at_stroller_speed.gif",
+      "source_sha256": "a73c9b8ccd1b9c7d13e5b091626d68edf7ad0f3f47e3b981420eead8c1fbe883",
+      "frame": 35,
+      "crop_box": [
+        65,
+        215,
+        685,
+        835
+      ],
+      "adjustment": "saturation 0.88",
+      "row": 2,
+      "column": 3
+    },
+    {
+      "day": "09",
+      "source": "docs/assets/09/a_landscape_of_surnames_top20.gif",
+      "source_sha256": "d89504b2d4df5b76c7c93b465c7c124a61a6d4bc051baf3dd22cb17501052997",
+      "frame": 41,
+      "crop_box": [
+        145,
+        225,
+        795,
+        875
+      ],
+      "adjustment": "none",
+      "row": 2,
+      "column": 4
+    },
+    {
+      "day": "11",
+      "source": "docs/assets/11/where_sounds_ripple.gif",
+      "source_sha256": "d3423b60ecb10cf05b310732698ffdec6972ccfe7ab056f310b664c3999510fc",
+      "frame": 20,
+      "crop_box": [
+        290,
+        160,
+        890,
+        760
+      ],
+      "adjustment": "none",
+      "row": 2,
+      "column": 5
+    },
+    {
+      "day": "12",
+      "source": "docs/assets/12/The_Shape_of_Wind_January.gif",
+      "source_sha256": "5158d59724d9e28cd9e059ac78fd06a8bfd324305ebeeb69f2dbc373987a1d96",
+      "frame": 65,
+      "crop_box": [
+        180,
+        125,
+        980,
+        925
+      ],
+      "adjustment": "gentle shadow lift; deep blue retained",
+      "row": 3,
+      "column": 1
+    },
+    {
+      "day": "14",
+      "source": "docs/assets/14/atlas_of_impossible_places_camera_preview.gif",
+      "source_sha256": "391ab63b7652c9b12cb0d399a24950880b8d3f7dafcddc1a372eb5848e4f7a8d",
+      "frame": 84,
+      "crop_box": [
+        150,
+        155,
+        550,
+        555
+      ],
+      "adjustment": "warm paper highlights only; dark ink unchanged",
+      "row": 3,
+      "column": 2
+    },
+    {
+      "day": "15",
+      "source": "docs/assets/15/day15_philadelphia_gazetteer.png",
+      "source_sha256": "a5f86b4b3d3648bde4a5624173ea74644ff965765ca5010d53d919fa070675bc",
+      "frame": null,
+      "crop_box": [
+        590,
+        380,
+        2190,
+        1980
+      ],
+      "adjustment": "none",
+      "row": 3,
+      "column": 3
+    },
+    {
+      "day": "19",
+      "source": "docs/assets/19/day19.png",
+      "source_sha256": "c199510500faa5da8e02e28bd3b6cc50f5502a1d3e1da06b07b65ddc85fd7a36",
+      "frame": null,
+      "crop_box": [
+        460,
+        225,
+        1260,
+        1025
+      ],
+      "adjustment": "none",
+      "row": 3,
+      "column": 4
+    },
+    {
+      "day": "20",
+      "source": "docs/assets/20/new_york_day_and_night.gif",
+      "source_sha256": "f7609683517956fc9fc5f8dc075356bdd23f8cd684a9fd5448faf2e236ea23f2",
+      "frame": 1,
+      "crop_box": [
+        150,
+        650,
+        1750,
+        2250
+      ],
+      "adjustment": "saturation 0.88",
+      "row": 3,
+      "column": 5
+    },
+    {
+      "day": "21",
+      "source": "docs/assets/21/day21_three_street_fabrics_of_manhattan.png",
+      "source_sha256": "25b7d7f20e5c38100e8b2e9b3399d6e722575970f57800911156f3efc517dd54",
+      "frame": null,
+      "crop_box": [
+        650,
+        345,
+        1140,
+        835
+      ],
+      "adjustment": "warm paper highlights only; dark ink unchanged",
+      "row": 4,
+      "column": 1
+    },
+    {
+      "day": "22",
+      "source": "docs/assets/22/day22_the_pacific_reprojected.gif",
+      "source_sha256": "39af61421f87d06c2cd5ead09a5c5b319f08b346ff690aacddbdb5956cf62109",
+      "frame": 1,
+      "crop_box": [
+        340,
+        30,
+        1070,
+        760
+      ],
+      "adjustment": "none",
+      "row": 4,
+      "column": 2
+    },
+    {
+      "day": "23",
+      "source": "docs/assets/23/day23_a_tasting_map_of_tea.gif",
+      "source_sha256": "3bb76c36d77d40d5474c07885401375d4ae037f90d3cee7b44e6d502b8ac964c",
+      "frame": 4,
+      "crop_box": [
+        200,
+        210,
+        1100,
+        1110
+      ],
+      "adjustment": "none",
+      "row": 4,
+      "column": 3
+    },
+    {
+      "day": "24",
+      "source": "docs/assets/24/getting_home_to_summit.gif",
+      "source_sha256": "142f3f99a6c93bb5fc562c3e60c029385955be64f4e334f61ff2fafbc72d29e6",
+      "frame": 3,
+      "crop_box": [
+        100,
+        320,
+        880,
+        1100
+      ],
+      "adjustment": "none",
+      "row": 4,
+      "column": 4
+    },
+    {
+      "day": "25",
+      "source": "docs/assets/25/day25_taiwan_two_landscapes.gif",
+      "source_sha256": "bc2940286d5491dd7b33593c586d319160a2361215715727d7df0f2256a1cd94",
+      "frame": 0,
+      "crop_box": [
+        420,
+        175,
+        1320,
+        1075
+      ],
+      "adjustment": "none",
+      "row": 4,
+      "column": 5
+    },
+    {
+      "day": "26",
+      "source": "docs/assets/26/looking_for_the_falls_enfield.gif",
+      "source_sha256": "767dba72e9fde355255912ddd9598a6236e3f49853d169f70cb92e15df6577f3",
+      "frame": 61,
+      "crop_box": [
+        550,
+        460,
+        1050,
+        960
+      ],
+      "adjustment": "none",
+      "row": 5,
+      "column": 1
+    },
+    {
+      "day": "27",
+      "source": "docs/assets/27/among_the_giants.gif",
+      "source_sha256": "e364c158fef0f0b438aab6f787eb831b0e49d13fe370658591334ae788114a5d",
+      "frame": 119,
+      "crop_box": [
+        0,
+        280,
+        900,
+        1180
+      ],
+      "adjustment": "none",
+      "row": 5,
+      "column": 2
+    },
+    {
+      "day": "28",
+      "source": "docs/assets/28/the_wanderer.gif",
+      "source_sha256": "4146df63375967996ed3bd2d43f4f73cbad8760215ed32840af89943e5920e22",
+      "frame": 0,
+      "crop_box": [
+        115,
+        160,
+        965,
+        1010
+      ],
+      "adjustment": "none",
+      "row": 5,
+      "column": 3
+    },
+    {
+      "day": "29",
+      "source": "docs/assets/29/nanjing_layer_by_layer.gif",
+      "source_sha256": "9142aaf573a31fa1a294115922f44047abf0708edd78e100e5d42645501f120c",
+      "frame": 60,
+      "crop_box": [
+        260,
+        290,
+        1380,
+        1410
+      ],
+      "adjustment": "none",
+      "row": 5,
+      "column": 4
+    },
+    {
+      "day": "30",
+      "source": "docs/assets/30/oilfield_childhood.png",
+      "source_sha256": "3a356b9d9f0f5eeec5ba2105e0dc60a954158989c4aaa8b35032f3ac50b573a4",
+      "frame": null,
+      "crop_box": [
+        490,
+        580,
+        1140,
+        1230
+      ],
+      "adjustment": "warm paper highlights only; dark ink unchanged",
+      "row": 5,
+      "column": 5
+    }
+  ]
+}

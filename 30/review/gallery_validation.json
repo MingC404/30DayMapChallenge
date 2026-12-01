@@ -7,8 +7,25 @@
         1600,
         1600
       ],
-      "width": 862.25,
-      "height": 862.25,
+      "width": 603.5625,
+      "height": 603.5625,
+      "mediaWidth": 862.25,
+      "ratio": 0.6999855030443607,
+      "centerOffset": 0,
+      "no_overflow": true
+    },
+    {
+      "day": "29",
+      "viewport_width": 1366,
+      "natural": [
+        1600,
+        1600
+      ],
+      "width": 587.375,
+      "height": 587.375,
+      "mediaWidth": 839.125,
+      "ratio": 0.6999851035304633,
+      "centerOffset": 0,
       "no_overflow": true
     },
     {
@@ -18,8 +35,11 @@
         1600,
         1600
       ],
-      "width": 350,
-      "height": 350,
+      "width": 245,
+      "height": 245,
+      "mediaWidth": 350,
+      "ratio": 0.7,
+      "centerOffset": 0,
       "no_overflow": true
     },
     {
@@ -29,8 +49,11 @@
         1600,
         1600
       ],
-      "width": 292,
-      "height": 292,
+      "width": 204.390625,
+      "height": 204.390625,
+      "mediaWidth": 292,
+      "ratio": 0.6999678938356164,
+      "centerOffset": -0.0078125,
       "no_overflow": true
     },
     {
@@ -40,8 +63,25 @@
         1254,
         1254
       ],
-      "width": 862.25,
-      "height": 862.25,
+      "width": 603.5625,
+      "height": 603.5625,
+      "mediaWidth": 862.25,
+      "ratio": 0.6999855030443607,
+      "centerOffset": 0,
+      "no_overflow": true
+    },
+    {
+      "day": "30",
+      "viewport_width": 1366,
+      "natural": [
+        1254,
+        1254
+      ],
+      "width": 587.375,
+      "height": 587.375,
+      "mediaWidth": 839.125,
+      "ratio": 0.6999851035304633,
+      "centerOffset": 0,
       "no_overflow": true
     },
     {
@@ -51,8 +91,11 @@
         1254,
         1254
       ],
-      "width": 350,
-      "height": 350,
+      "width": 245,
+      "height": 245,
+      "mediaWidth": 350,
+      "ratio": 0.7,
+      "centerOffset": 0,
       "no_overflow": true
     },
     {
@@ -62,8 +105,11 @@
         1254,
         1254
       ],
-      "width": 292,
-      "height": 292,
+      "width": 204.390625,
+      "height": 204.390625,
+      "mediaWidth": 292,
+      "ratio": 0.6999678938356164,
+      "centerOffset": -0.0078125,
       "no_overflow": true
     }
   ],

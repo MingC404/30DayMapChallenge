@@ -18,7 +18,9 @@
       "source": "30/d30-oilfield-plan-sketch-v5.png",
       "path": "assets/30/oilfield_childhood.png",
       "label": "Full-size PNG",
-      "alt": "Black-and-white overhead memory map of Huabei Oilfield, with family housing, school, hospital, wheat fields, park, drilling site, refinery and three pumpjacks."
+      "alt": "Black-and-white overhead memory map of Huabei Oilfield, with family housing, school, hospital, wheat fields, park, drilling site, refinery and three pumpjacks.",
+      "displayScale": 0.7,
+      "fitViewport": false
     }
   ],
   "downloads": []

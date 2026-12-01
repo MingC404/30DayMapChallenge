@@ -19,6 +19,8 @@ const specs=[{
  tools:['AI-assisted drawing','Pen & paper study'],evidence:['30/README.md','30/d30-v5-imagegen-prompt.txt'],
  media:[{source:'30/d30-oilfield-plan-sketch-v5.png',path:'assets/30/oilfield_childhood.png',label:'Full-size PNG',alt:'Black-and-white overhead memory map of Huabei Oilfield, with family housing, school, hospital, wheat fields, park, drilling site, refinery and three pumpjacks.'}],downloads:[]
 }];
+// Scale relative to each card's original media column, on desktop and mobile.
+for(const e of specs)Object.assign(e.media[0],{displayScale:0.7,fitViewport:false});
 const baselineFiles=['docs/index.html','scripts/maps_index_template.html','scripts/gallery_entries.json','docs/gallery-manifest.json'];
 const baselinePath='.work/final-days/baseline.json';
 if(!fs.existsSync(path.join(root,baselinePath)))json(baselinePath,Object.fromEntries(baselineFiles.map(p=>[p,read(p)])));
@@ -39,7 +41,8 @@ function card(e){
  let img=`<img src="${m.path}" alt="${esc(m.alt)}" width="${w}" height="${h}" loading="lazy"${m.staticFallback?` data-static-fallback="${m.staticFallback}" onerror="this.onerror=null;this.src=this.dataset.staticFallback"`:''}>`;
  if(m.staticFallback)img=`<picture><source media="(prefers-reduced-motion: reduce)" srcset="${m.staticFallback}">${img}</picture>`;
  const links=[...e.media,...e.downloads].map(m=>`<a href="${m.path}" target="_blank" rel="noopener noreferrer">${esc(m.label)}</a>`).join('');
- return `<article id="day-${e.day}" aria-labelledby="title-${e.day}" data-author="${e.author}"><header><p class="day">DAY ${e.day} / ${esc(e.theme.toUpperCase())}</p><h2 id="title-${e.day}">${esc(e.title)}</h2><p class="description">${esc(e.description)}</p><p class="description">${e.credits}</p><p class="tools">${esc(e.tools.join(' · '))}</p><nav class="links" aria-label="Day ${e.day} resources">${links}<a href="https://github.com/MingC404/30DayMapChallenge/tree/main/${e.day}" target="_blank" rel="noopener noreferrer">Source &amp; methods</a></nav></header><div class="media-grid"><figure><a class="cover-link" href="${m.path}" target="_blank" rel="noopener noreferrer" aria-label="${esc(e.title)} — Open full-size ${e.day==='29'?'animation':'map'} (new tab)">${img}</a></figure></div></article>\n`;
+ const figureStyle=` style="width:${m.displayScale*100}%;margin-inline:auto"`;
+ return `<article id="day-${e.day}" aria-labelledby="title-${e.day}" data-author="${e.author}"><header><p class="day">DAY ${e.day} / ${esc(e.theme.toUpperCase())}</p><h2 id="title-${e.day}">${esc(e.title)}</h2><p class="description">${esc(e.description)}</p><p class="description">${e.credits}</p><p class="tools">${esc(e.tools.join(' · '))}</p><nav class="links" aria-label="Day ${e.day} resources">${links}<a href="https://github.com/MingC404/30DayMapChallenge/tree/main/${e.day}" target="_blank" rel="noopener noreferrer">Source &amp; methods</a></nav></header><div class="media-grid"><figure${figureStyle}><a class="cover-link" href="${m.path}" target="_blank" rel="noopener noreferrer" aria-label="${esc(e.title)} — Open full-size ${e.day==='29'?'animation':'map'} (new tab)">${img}</a></figure></div></article>\n`;
 }
 const strip=s=>s.replace(/<article id="day-(?:29|30)"(?=\s|>)[\s\S]*?<\/article>\r?\n?/g,'');
 for(const p of ['docs/index.html','scripts/maps_index_template.html']){

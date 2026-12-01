@@ -38,7 +38,7 @@ const articles=entries.map(e=>{
   if(privatePreview){src='/local-day13/'+m.source.slice(3);href=interactive;[w,h]=dimensions(fs.readFileSync(path.join(root,m.source)));}
   else {const b=publish(m,e);[w,h]=dimensions(b);src=publicURL(m.path);href=interactive||src;managed.push(m.path);}
   const action=interactive?'Open interactive map':m.path.endsWith('.gif')?'Open full-size animation':'Open full-size map';
-  const figureStyle=m.displayScale?` style="width:${Math.min(1,Math.max(.1,Number(m.displayScale)))*100}%;max-width:calc(100svh - 64px);margin-inline:auto"`:"";
+  const figureStyle=m.displayScale?` style="width:${Math.min(1,Math.max(.1,Number(m.displayScale)))*100}%;${m.fitViewport===false?'':'max-width:calc(100svh - 64px);'}margin-inline:auto"`:"";
   const fallback=m.staticFallback?publicURL(m.staticFallback):null;
   let image=`<img src="${esc(src)}" alt="${esc(alt)}" width="${w}" height="${h}"${e.day==='01'?'':' loading="lazy"'}${fallback?` data-static-fallback="${esc(fallback)}" onerror="this.onerror=null;this.src=this.dataset.staticFallback"`:''}>`;
   if(fallback)image=`<picture><source media="(prefers-reduced-motion: reduce)" srcset="${esc(fallback)}">${image}</picture>`;
@@ -49,7 +49,8 @@ const articles=entries.map(e=>{
  return `<article id="day-${e.day}" aria-labelledby="title-${e.day}"><header><p class="day">DAY ${e.day} / ${esc(e.theme.toUpperCase())}</p><h2 id="title-${e.day}">${esc(e.title)}</h2>${e.subtitle?`<p class="description">${esc(e.subtitle)}</p>`:''}${(e.descriptionParagraphs||[e.description]).map(p=>`<p class="description">${esc(p)}</p>`).join('')}${collageCredits}${e.credits?`<p class="description">${esc(e.credits)}</p>`:''}<p class="tools">${esc(e.tools.join(' · '))}</p><nav class="links" aria-label="Day ${e.day} resources">${interactive?`<a href="${esc(interactive)}" target="_blank" rel="noopener noreferrer">View interactive map</a>`:''}<a href="https://github.com/MingC404/30DayMapChallenge/tree/main/${e.day}" target="_blank" rel="noopener noreferrer">Source &amp; methods</a>${downloads}</nav></header><div class="media-grid${e.media.length>1?' dual':''}">${media}</div></article>`;
 }).join('\n');
 const template=fs.readFileSync(path.join(__dirname,'gallery_template.html'),'utf8');
-const html=template.replace('<!-- GALLERY_ENTRIES -->',articles);
+const html=require('./gallery_visual_index.cjs').addVisualIndex(template.replace('<!-- GALLERY_ENTRIES -->',articles));
+for(const match of html.matchAll(/src="(assets\/thumbnails\/[^" ]+\.webp)"/g))managed.push(match[1]);
 if(local){fs.mkdirSync(localDir,{recursive:true});fs.writeFileSync(path.join(localDir,'index.html'),html);console.log('Local preview prepared without copying restricted map/data: '+path.join(localDir,'index.html'));}
 else{
  fs.writeFileSync(path.join(docs,'index.html'),html);fs.writeFileSync(path.join(__dirname,'maps_index_template.html'),html);fs.closeSync(fs.openSync(path.join(docs,'.nojekyll'),'a'));
